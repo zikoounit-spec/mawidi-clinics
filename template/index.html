@@ -21,174 +21,33 @@
       --danger-text: #991b1b;
     }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: 'Tajawal', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      padding: 16px;
-    }
-    .container {
-      max-width: 480px;
-      margin: 0 auto;
-      background: var(--card);
-      border-radius: 22px;
-      overflow: hidden;
-      box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
-      border: 1px solid var(--border);
-    }
-    .header {
-      background: linear-gradient(135deg, #0369a1 0%, #0284c7 100%);
-      color: #ffffff;
-      padding: 22px 20px;
-      position: relative;
-    }
-    .top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 10px;
-      gap: 8px;
-    }
-    .badge {
-      background: rgba(255, 255, 255, 0.2);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-    }
-    .lang-btn {
-      background: #ffffff;
-      color: var(--primary-dark);
-      border: none;
-      border-radius: 999px;
-      padding: 4px 12px;
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 12px;
-      cursor: pointer;
-    }
-    .header h1 {
-      margin: 0 0 6px;
-      font-size: 22px;
-      font-weight: 800;
-    }
-    .header p {
-      margin: 0;
-      font-size: 14px;
-      opacity: 0.92;
-    }
-    .map-link {
-      display: inline-block;
-      margin-top: 10px;
-      color: #e0f2fe;
-      font-size: 13px;
-      font-weight: 700;
-      text-decoration: underline;
-    }
-    .demo-banner {
-      background: #fef3c7;
-      color: #92400e;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 8px 14px;
-      text-align: center;
-      border-bottom: 1px solid #fde68a;
-    }
-    .body {
-      padding: 20px;
-    }
-    .section-title {
-      font-size: 15px;
-      font-weight: 800;
-      margin: 16px 0 8px;
-      color: #0c4a6e;
-    }
+    body { margin: 0; font-family: 'Tajawal', sans-serif; background: var(--bg); color: var(--text); padding: 16px; }
+    .container { max-width: 480px; margin: 0 auto; background: var(--card); border-radius: 22px; overflow: hidden; box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08); border: 1px solid var(--border); }
+    .header { background: linear-gradient(135deg, #0369a1 0%, #0284c7 100%); color: #ffffff; padding: 22px 20px; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 8px; }
+    .badge { background: rgba(255, 255, 255, 0.2); padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .lang-btn { background: #ffffff; color: var(--primary-dark); border: none; border-radius: 999px; padding: 4px 12px; font-family: inherit; font-weight: 700; font-size: 12px; cursor: pointer; }
+    .header h1 { margin: 0 0 6px; font-size: 22px; font-weight: 800; }
+    .header p { margin: 0; font-size: 14px; opacity: 0.92; }
+    .trust-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; font-size: 12px; font-weight: 700; opacity: 0.95; }
+    .map-link { display: inline-block; margin-top: 10px; color: #e0f2fe; font-size: 13px; font-weight: 700; text-decoration: underline; }
+    .demo-banner { background: #fef3c7; color: #92400e; font-size: 12px; font-weight: 700; padding: 8px 14px; text-align: center; border-bottom: 1px solid #fde68a; }
+    .body { padding: 20px; }
+    .section-title { font-size: 15px; font-weight: 800; margin: 16px 0 8px; color: #0c4a6e; }
     .section-title:first-child { margin-top: 0; }
-    .treatments {
-      display: grid;
-      gap: 8px;
-    }
-    .t-item {
-      border: 1.5px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 14px;
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      transition: 0.15s;
-      background: #ffffff;
-    }
-    .t-item.active {
-      border-color: var(--primary);
-      background: #f0f9ff;
-    }
+    .treatments { display: grid; gap: 8px; }
+    .t-item { border: 1.5px solid var(--border); border-radius: 12px; padding: 12px 14px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: 0.15s; background: #ffffff; }
+    .t-item.active { border-color: var(--primary); background: #f0f9ff; box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.12); }
     .t-name { font-weight: 700; font-size: 14px; }
-    .t-price { font-size: 13px; font-weight: 700; color: var(--primary-dark); }
-    .input, select {
-      width: 100%;
-      padding: 12px 14px;
-      border: 1.5px solid var(--border);
-      border-radius: 12px;
-      font-family: inherit;
-      font-size: 14px;
-      background: #ffffff;
-      color: var(--text);
-      margin-bottom: 10px;
-    }
-    .slots {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-    .slot {
-      padding: 10px 6px;
-      border: 1.5px solid var(--border);
-      border-radius: 10px;
-      text-align: center;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      background: #ffffff;
-    }
-    .slot.active {
-      background: var(--primary);
-      color: #ffffff;
-      border-color: var(--primary);
-    }
-    .slot.booked {
-      background: var(--danger-bg);
-      color: var(--danger-text);
-      border-color: #fecaca;
-      cursor: not-allowed;
-      text-decoration: line-through;
-      opacity: 0.78;
-    }
-    .submit-btn {
-      width: 100%;
-      padding: 14px;
-      border: none;
-      border-radius: 14px;
-      background: var(--success);
-      color: #ffffff;
-      font-family: inherit;
-      font-size: 16px;
-      font-weight: 800;
-      cursor: pointer;
-      box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25);
-    }
-    .submit-btn:disabled {
-      opacity: 0.6;
-      cursor: not-allowed;
-    }
-    .note {
-      margin-top: 10px;
-      text-align: center;
-      font-size: 12px;
-      color: var(--muted);
-    }
+    .t-price { font-size: 13px; font-weight: 800; color: var(--primary-dark); }
+    .input, select { width: 100%; padding: 12px 14px; border: 1.5px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 14px; background: #ffffff; color: var(--text); margin-bottom: 10px; }
+    .slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+    .slot { padding: 10px 6px; border: 1.5px solid var(--border); border-radius: 10px; text-align: center; font-size: 13px; font-weight: 700; cursor: pointer; background: #ffffff; }
+    .slot.active { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+    .slot.booked { background: var(--danger-bg); color: var(--danger-text); border-color: #fecaca; cursor: not-allowed; text-decoration: line-through; opacity: 0.78; }
+    .submit-btn { width: 100%; padding: 14px; border: none; border-radius: 14px; background: var(--success); color: #ffffff; font-family: inherit; font-size: 16px; font-weight: 800; cursor: pointer; box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25); }
+    .submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+    .note { margin-top: 10px; text-align: center; font-size: 12px; color: var(--muted); }
   </style>
 </head>
 <body>
@@ -196,15 +55,19 @@
     <div class="header">
       <div class="top-bar">
         <span class="badge" id="specBadge">{{SPECIALTY}}</span>
-        <button class="lang-btn" id="langToggle" type="button">FR / EN</button>
+        <button class="lang-btn" id="langToggle" type="button">FR</button>
       </div>
       <h1 id="clinicName">{{CLINIC_NAME}}</h1>
       <p id="clinicCity">{{CITY}}</p>
+      <div class="trust-row">
+        <span>★ حجز مؤكد فوري</span>
+        <span>• بدون انتظار</span>
+      </div>
       <a class="map-link" href="{{MAPS_URL}}" target="_blank" rel="noopener" id="mapLabel">موقع العيادة على خرائط جوجل</a>
     </div>
 
     <div class="demo-banner" id="demoBanner">
-      وضع المعاينة: الأوقات المحجوزة تظهر باللون الأحمر لمنع تضارب المواعيد تلقائياً
+      وضع المعاينة: عند التفعيل تُقرأ الأسعار والعروض حياً من جدول العيادة مع منع تضارب المواعيد
     </div>
 
     <div class="body">
@@ -229,65 +92,45 @@
     const CLINIC_PHONE = "{{CLINIC_PHONE}}";
     const SECONDARY_LANG = "{{SECONDARY_LANG}}";
     const APPS_SCRIPT_URL = "{{APPS_SCRIPT_URL}}";
-    const TREATMENTS = {{TREATMENTS_JSON}};
+    const META_PIXEL_ID = "";
+    let TREATMENTS = {{TREATMENTS_JSON}};
     const ALL_SLOTS = ["09:30", "10:30", "11:30", "14:30", "15:30", "16:30"];
 
+    const urlParams = new URLSearchParams(window.location.search);
+    const adServiceParam = (urlParams.get("service") || "").trim().toLowerCase();
+
     let currentLang = "ar";
-    let selectedTreatment = TREATMENTS[0] ? TREATMENTS[0].name : "استشارة طبية";
-    let selectedPrice = TREATMENTS[0] ? TREATMENTS[0].price : "";
+    let selectedIndex = 0;
     let selectedSlot = "";
     let bookedSlots = [];
 
+    if (META_PIXEL_ID) {
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+      (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', META_PIXEL_ID); fbq('track', 'PageView');
+    }
+
     const dict = {
-      ar: {
-        dir: "rtl",
-        map: "موقع العيادة على خرائط جوجل",
-        demo: "وضع المعاينة: الأوقات المحجوزة تظهر باللون الأحمر لمنع تضارب المواعيد تلقائياً",
-        t1: "1. اختر الخدمة المطلوبة",
-        t2: "2. اختر اليوم والساعة المناسبة",
-        t3: "3. معلومات المريض",
-        namePh: "الاسم الكامل",
-        phonePh: "رقم الهاتف / الواتساب",
-        btn: "تأكيد الحجز عبر واتساب",
-        note: "سيتم فتح واتساب العيادة مباشرة برسالة حجز مرتبة",
-        bookedLabel: "محجوز",
-        alertMissing: "يرجى اختيار الساعة وإدخال الاسم ورقم الهاتف."
-      },
-      fr: {
-        dir: "ltr",
-        map: "Voir la clinique sur Google Maps",
-        demo: "Mode démo : les créneaux déjà réservés sont bloqués automatiquement",
-        t1: "1. Choisissez le soin souhaité",
-        t2: "2. Choisissez le jour et l'heure",
-        t3: "3. Vos coordonnées",
-        namePh: "Nom complet",
-        phonePh: "Numéro de téléphone / WhatsApp",
-        btn: "Confirmer sur WhatsApp",
-        note: "WhatsApp s'ouvrira avec votre demande de rendez-vous prête",
-        bookedLabel: "Réservé",
-        alertMissing: "Veuillez choisir un créneau et saisir votre nom et téléphone."
-      },
-      en: {
-        dir: "ltr",
-        map: "View Clinic on Google Maps",
-        demo: "Demo Mode: Taken slots are locked automatically to prevent double booking",
-        t1: "1. Select Treatment",
-        t2: "2. Select Date & Time",
-        t3: "3. Patient Details",
-        namePh: "Full Name",
-        phonePh: "Phone / WhatsApp Number",
-        btn: "Confirm via WhatsApp",
-        note: "WhatsApp will open directly with your structured appointment details",
-        bookedLabel: "Booked",
-        alertMissing: "Please select a time slot and enter your name and phone."
-      }
+      ar: { dir: "rtl", map: "موقع العيادة على خرائط جوجل", demo: "وضع المعاينة: عند التفعيل تُقرأ الأسعار والعروض حياً من جدول العيادة مع منع تضارب المواعيد", t1: "1. اختر الخدمة المطلوبة", t2: "2. اختر اليوم والساعة المناسبة", t3: "3. معلومات المريض", namePh: "الاسم الكامل", phonePh: "رقم الهاتف / الواتساب", btn: "تأكيد الحجز عبر واتساب", note: "سيتم فتح واتساب العيادة مباشرة برسالة حجز مرتبة", bookedLabel: "محجوز", alertMissing: "يرجى اختيار الساعة وإدخال الاسم ورقم الهاتف." },
+      fr: { dir: "ltr", map: "Voir la clinique sur Google Maps", demo: "Mode démo : tarifs dynamiques liés à Google Sheets + blocage automatique des créneaux", t1: "1. Choisissez le soin souhaité", t2: "2. Choisissez le jour et l'heure", t3: "3. Vos coordonnées", namePh: "Nom complet", phonePh: "Numéro de téléphone / WhatsApp", btn: "Confirmer sur WhatsApp", note: "WhatsApp s'ouvrira avec votre demande de rendez-vous prête", bookedLabel: "Réservé", alertMissing: "Veuillez choisir un créneau et saisir votre nom et téléphone." },
+      en: { dir: "ltr", map: "View Clinic on Google Maps", demo: "Demo Mode: Live pricing from Google Sheets + automatic slot locking", t1: "1. Select Treatment", t2: "2. Select Date & Time", t3: "3. Patient Details", namePh: "Full Name", phonePh: "Phone / WhatsApp Number", btn: "Confirm via WhatsApp", note: "WhatsApp will open directly with your structured appointment details", bookedLabel: "Booked", alertMissing: "Please select a time slot and enter your name and phone." }
     };
 
     const langBtn = document.getElementById("langToggle");
     langBtn.textContent = SECONDARY_LANG === "fr" ? "FR" : "EN";
+    if (APPS_SCRIPT_URL) document.getElementById("demoBanner").style.display = "none";
 
-    if (APPS_SCRIPT_URL) {
-      document.getElementById("demoBanner").style.display = "none";
+    function matchAdService() {
+      if (!adServiceParam || !TREATMENTS.length) return;
+      const idx = TREATMENTS.findIndex((item, i) =>
+        String(item.id || (i + 1)).toLowerCase() === adServiceParam ||
+        (item.name || "").toLowerCase().includes(adServiceParam) ||
+        (item.name_alt || "").toLowerCase().includes(adServiceParam)
+      );
+      if (idx !== -1) selectedIndex = idx;
     }
 
     function renderTreatments() {
@@ -295,14 +138,12 @@
       box.innerHTML = "";
       TREATMENTS.forEach((item, idx) => {
         const div = document.createElement("div");
-        div.className = "t-item" + (idx === 0 ? " active" : "");
+        div.className = "t-item" + (idx === selectedIndex ? " active" : "");
         const label = currentLang === "ar" ? item.name : (item.name_alt || item.name);
         div.innerHTML = `<span class="t-name">${label}</span><span class="t-price">${item.price}</span>`;
         div.onclick = () => {
-          document.querySelectorAll(".t-item").forEach(el => el.classList.remove("active"));
-          div.classList.add("active");
-          selectedTreatment = label;
-          selectedPrice = item.price;
+          selectedIndex = idx;
+          renderTreatments();
         };
         box.appendChild(div);
       });
@@ -323,17 +164,25 @@
       }
     }
 
-    async function loadBookedSlots() {
+    async function loadLiveData(isInit) {
       const date = document.getElementById("dateSelect").value;
       selectedSlot = "";
       if (!APPS_SCRIPT_URL) {
         bookedSlots = ["10:30", "15:30"];
+        matchAdService();
+        renderTreatments();
         renderSlots();
         return;
       }
       try {
-        const res = await fetch(`${APPS_SCRIPT_URL}?action=booked&date=${encodeURIComponent(date)}`);
+        const action = isInit ? "init" : "booked";
+        const res = await fetch(`${APPS_SCRIPT_URL}?action=${action}&date=${encodeURIComponent(date)}`);
         const json = await res.json();
+        if (isInit && Array.isArray(json.services) && json.services.length) {
+          TREATMENTS = json.services;
+          matchAdService();
+          renderTreatments();
+        }
         bookedSlots = Array.isArray(json.booked) ? json.booked : [];
       } catch (e) {
         bookedSlots = [];
@@ -386,17 +235,23 @@
       applyLang();
     };
 
-    document.getElementById("dateSelect").onchange = loadBookedSlots;
+    document.getElementById("dateSelect").onchange = () => loadLiveData(false);
 
     document.getElementById("bookBtn").onclick = async () => {
       const t = dict[currentLang];
       const name = document.getElementById("patientName").value.trim();
       const phone = document.getElementById("patientPhone").value.trim();
       const date = document.getElementById("dateSelect").value;
+      const item = TREATMENTS[selectedIndex] || { name: "استشارة", price: "" };
+      const selectedTreatment = currentLang === "ar" ? item.name : (item.name_alt || item.name);
+      const selectedPrice = item.price || "";
+
       if (!selectedSlot || !name || !phone) {
         alert(t.alertMissing);
         return;
       }
+
+      if (window.fbq && META_PIXEL_ID) fbq('track', 'Lead');
 
       if (APPS_SCRIPT_URL) {
         try {
@@ -407,11 +262,8 @@
             mode: "no-cors",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
-              date: date,
-              time: selectedSlot,
-              name: name,
-              phone: phone,
-              treatment: selectedTreatment
+              date: date, time: selectedSlot, name: name,
+              phone: phone, treatment: selectedTreatment, price: selectedPrice
             })
           });
           btn.disabled = false;
@@ -431,8 +283,7 @@
     };
 
     populateDates();
-    renderTreatments();
-    loadBookedSlots();
+    loadLiveData(true);
   </script>
 </body>
 </html>
