@@ -135,12 +135,22 @@
 
     function renderTreatments() {
       const box = document.getElementById("treatmentList");
-      box.innerHTML = "";
+      box.textContent = "";
       TREATMENTS.forEach((item, idx) => {
         const div = document.createElement("div");
         div.className = "t-item" + (idx === selectedIndex ? " active" : "");
-        const label = currentLang === "ar" ? item.name : (item.name_alt || item.name);
-        div.innerHTML = `<span class="t-name">${label}</span><span class="t-price">${item.price}</span>`;
+        const label = currentLang === "ar" ? (item.name || "") : (item.name_alt || item.name || "");
+
+        const nameSpan = document.createElement("span");
+        nameSpan.className = "t-name";
+        nameSpan.textContent = label;
+
+        const priceSpan = document.createElement("span");
+        priceSpan.className = "t-price";
+        priceSpan.textContent = item.price || "";
+
+        div.appendChild(nameSpan);
+        div.appendChild(priceSpan);
         div.onclick = () => {
           selectedIndex = idx;
           renderTreatments();
@@ -151,7 +161,7 @@
 
     function populateDates() {
       const sel = document.getElementById("dateSelect");
-      sel.innerHTML = "";
+      sel.textContent = "";
       const today = new Date();
       for (let i = 0; i < 7; i++) {
         const d = new Date(today);
@@ -192,7 +202,7 @@
 
     function renderSlots() {
       const grid = document.getElementById("slotGrid");
-      grid.innerHTML = "";
+      grid.textContent = "";
       const t = dict[currentLang];
       ALL_SLOTS.forEach(slot => {
         const isBooked = bookedSlots.includes(slot);
