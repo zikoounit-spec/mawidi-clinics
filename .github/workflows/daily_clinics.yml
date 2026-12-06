@@ -32,8 +32,6 @@ jobs:
       - name: Run clinic discovery and page generation
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python src/main.py
 
       - name: Commit and push new clinic pages
@@ -47,4 +45,14 @@ jobs:
             git push origin main
           else
             echo "No new changes to push."
+          fi
+
+      - name: Wait for GitHub Pages and send Telegram alerts
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -f /tmp/pending_telegram.json ]; then
+            sleep 60
+            python src/main.py --notify-only
           fi
