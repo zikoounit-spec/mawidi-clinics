@@ -338,5 +338,190 @@
     ],
     "date_added": "2026-12-06",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/mareez-clinics-018792/"
+  },
+  {
+    "name": "عيادات أسس البشرة",
+    "city": "الخبر",
+    "country": "SA",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "966509223379",
+    "slug": "skin-essentials-khobar-d3303a",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "حقن البوتوكس",
+        "name_alt": "Botox Injections",
+        "price": "950 ريال"
+      },
+      {
+        "id": "2",
+        "name": "فيلر الشفاه والوجه",
+        "name_alt": "Dermal Fillers",
+        "price": "1100 ريال"
+      },
+      {
+        "id": "3",
+        "name": "تنظيف البشرة هايدرافاشيال",
+        "name_alt": "HydraFacial Treatment",
+        "price": "450 ريال"
+      },
+      {
+        "id": "4",
+        "name": "جلسة ليزر كربوني",
+        "name_alt": "Carbon Laser Peel",
+        "price": "350 ريال"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/skin-essentials-khobar-d3303a/"
+  },
+  {
+    "name": "عيادة نايا كلينك",
+    "city": "الخبر",
+    "country": "SA",
+    "specialty": "جلدية وتجميل",
+    "phone": "966535106183",
+    "slug": "naya-clinic-khobar-0e0ad8",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "كشف واستشارة جلدية",
+        "name_alt": "Dermatology Consultation",
+        "price": "150 ريال"
+      },
+      {
+        "id": "2",
+        "name": "حقن بلازما النضارة للوجه",
+        "name_alt": "Facial PRP Session",
+        "price": "500 ريال"
+      },
+      {
+        "id": "3",
+        "name": "إبر نضارة للبشرة",
+        "name_alt": "Skin Booster Injections",
+        "price": "750 ريال"
+      },
+      {
+        "id": "4",
+        "name": "جلسة ليزر إزالة شعر الجسم",
+        "name_alt": "Full Body Laser",
+        "price": "550 ريال"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/naya-clinic-khobar-0e0ad8/"
+  },
+  {
+    "name": "عيادات ابن سينا لطب الأسنان",
+    "city": "الخبر",
+    "country": "SA",
+    "specialty": "طب وجراحة الأسنان",
+    "phone": "966551392284",
+    "slug": "avicena-dental-khobar-cac2b0",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "كشف وأشعة تشخيصية",
+        "name_alt": "Dental Checkup & X-Ray",
+        "price": "100 ريال"
+      },
+      {
+        "id": "2",
+        "name": "تركيب تاج زيركون",
+        "name_alt": "Zirconia Crown",
+        "price": "850 ريال"
+      },
+      {
+        "id": "3",
+        "name": "علاج وسحب عصب السن",
+        "name_alt": "Root Canal Treatment",
+        "price": "650 ريال"
+      },
+      {
+        "id": "4",
+        "name": "تنظيف وإزالة الجير",
+        "name_alt": "Teeth Scaling",
+        "price": "180 ريال"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/avicena-dental-khobar-cac2b0/"
+  },
+  {
+    "name": "عيادات سديل",
+    "city": "الرياض",
+    "country": "SA",
+    "specialty": "عيادة أسنان وتجميل",
+    "phone": "966591445556",
+    "slug": "sadeel-clinics-32f218",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان",
+        "name_alt": "Teeth Cleaning",
+        "price": "250 ريال"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "1200 ريال"
+      },
+      {
+        "id": "3",
+        "name": "حشو تجميلي",
+        "name_alt": "Cosmetic Filling",
+        "price": "350 ريال"
+      },
+      {
+        "id": "4",
+        "name": "توريد الجيم",
+        "name_alt": "Gums Whitening",
+        "price": "800 ريال"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/sadeel-clinics-32f218/"
+  },
+  {
+    "name": "جوزيف ديرم",
+    "city": "الرياض",
+    "country": "SA",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "966531505500",
+    "slug": "joseph-derm-426dd6",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "جلسة ليزر شعر كامل الجسم",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "599 ريال"
+      },
+      {
+        "id": "2",
+        "name": "إبرة نضارة البشرة",
+        "name_alt": "Skin Booster Injection",
+        "price": "950 ريال"
+      },
+      {
+        "id": "3",
+        "name": "حقن بوتكس للوجه",
+        "name_alt": "Botox Injection",
+        "price": "1200 ريال"
+      },
+      {
+        "id": "4",
+        "name": "جلسة بلازما للوجه PRP",
+        "name_alt": "PRP Facial Session",
+        "price": "650 ريال"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/joseph-derm-426dd6/"
   }
 ]
