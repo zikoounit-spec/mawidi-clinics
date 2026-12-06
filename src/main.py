@@ -4,6 +4,7 @@ import html
 import json
 import os
 import re
+import time
 import urllib.parse
 from datetime import date, datetime
 from pathlib import Path
@@ -25,7 +26,11 @@ LOG_PATH = ROOT / "data" / "clinics_log.json"
 TEMPLATE_PATH = ROOT / "template" / "index.html"
 DOCS_CLINICS_DIR = ROOT / "docs" / "clinics"
 
-GEMINI_MODEL = "gemini-4-hydrogen"
+GEMINI_MODELS = [
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite",
+]
 
 MOROCCO_CITIES = [
     ("Casablanca", "الدار البيضاء"),
@@ -226,19 +231,25 @@ def qualify_with_gemini(
 البيانات الخام:
 {json.dumps(raw_candidates[:20], ensure_ascii=False)}
 """
-    response = client.models.generate_content(
-        model=GEMINI_MODEL,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.2,
-        ),
-    )
-    try:
-        parsed = json.loads(response.text)
-        return parsed if isinstance(parsed, list) else []
-    except Exception:
-        return []
+    for model_name in GEMINI_MODELS:
+        for attempt in range(2):
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=0.2,
+                    ),
+                )
+                parsed = json.loads(response.text)
+                if isinstance(parsed, list):
+                    print(f"[{city_ar}] Used {model_name}: {len(parsed)} candidates")
+                    return parsed
+            except Exception as exc:
+                print(f"[{city_ar}] {model_name} attempt {attempt + 1} failed: {exc}")
+                time.sleep(3)
+    return []
 
 
 def render_clinic_page(clinic: dict[str, Any], country_code: str) -> str:
@@ -347,7 +358,7 @@ def run_dry_check() -> None:
     assert validate_rendered_html(html_out, "212612345678")
     slug = make_ascii_slug("clinique-ibtisama", "212612345678")
     assert re.match(r"^[a-z0-9-]+$", slug)
-    print("DRY RUN PASSED: All phone filters, phase quotas, HTML rendering, and QA checks succeeded.")
+    print("DRY RUN PASSED")
 
 
 def main() -> None:
