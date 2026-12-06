@@ -5,9 +5,10 @@ import json
 import os
 import random
 import re
+import shutil
 import time
 import urllib.parse
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -22,10 +23,10 @@ from google import genai
 from google.genai import types
 
 ROOT = Path(__file__).resolve().parent.parent
-STATE_PATH = ROOT / "data" / "state.json"
 LOG_PATH = ROOT / "data" / "clinics_log.json"
 TEMPLATE_PATH = ROOT / "template" / "index.html"
 DOCS_CLINICS_DIR = ROOT / "docs" / "clinics"
+PENDING_TG_PATH = Path("/tmp/pending_telegram.json")
 
 GEMINI_MODELS = [
     "gemini-4-hydrogen",
@@ -35,36 +36,21 @@ GEMINI_MODELS = [
 
 DAILY_QUOTA_MA = 10
 DAILY_QUOTA_GULF = 5
+DEMO_RETENTION_DAYS = 30
 
 MOROCCO_CITIES = [
-    ("Casablanca", "الدار البيضاء"),
-    ("Rabat", "الرباط"),
-    ("Tangier", "طنجة"),
-    ("Marrakech", "مراكش"),
-    ("Fes", "فاس"),
-    ("Agadir", "أكادير"),
-    ("Tetouan", "تطوان"),
-    ("Meknes", "مكناس"),
-    ("Kenitra", "القنيطرة"),
-    ("Oujda", "وجدة"),
-    ("Mohammedia", "المحمدية"),
-    ("El Jadida", "الجديدة"),
-    ("Nador", "الناظور"),
-    ("Beni Mellal", "بني ملال"),
+    ("Casablanca", "الدار البيضاء"), ("Rabat", "الرباط"), ("Tangier", "طنجة"),
+    ("Marrakech", "مراكش"), ("Fes", "فاس"), ("Agadir", "أكادير"),
+    ("Tetouan", "تطوان"), ("Meknes", "مكناس"), ("Kenitra", "القنيطرة"),
+    ("Oujda", "وجدة"), ("Mohammedia", "المحمدية"), ("El Jadida", "الجديدة"),
+    ("Nador", "الناظور"), ("Beni Mellal", "بني ملال"),
 ]
 
 GULF_CITIES = [
-    ("Riyadh", "الرياض", "SA"),
-    ("Jeddah", "جدة", "SA"),
-    ("Dammam", "الدمام", "SA"),
-    ("Khobar", "الخبر", "SA"),
-    ("Dubai", "دبي", "AE"),
-    ("Abu Dhabi", "أبوظبي", "AE"),
-    ("Sharjah", "الشارقة", "AE"),
-    ("Doha", "الدوحة", "QA"),
-    ("Kuwait City", "الكويت", "KW"),
-    ("Manama", "المنامة", "BH"),
-    ("Muscat", "مسقط", "OM"),
+    ("Riyadh", "الرياض", "SA"), ("Jeddah", "جدة", "SA"), ("Dammam", "الدمام", "SA"),
+    ("Khobar", "الخبر", "SA"), ("Dubai", "دبي", "AE"), ("Abu Dhabi", "أبوظبي", "AE"),
+    ("Sharjah", "الشارقة", "AE"), ("Doha", "الدوحة", "QA"), ("Kuwait City", "الكويت", "KW"),
+    ("Manama", "المنامة", "BH"), ("Muscat", "مسقط", "OM"),
 ]
 
 PHONE_REGEX = {
@@ -106,6 +92,26 @@ def save_json(path: Path, data: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+
+
+def cleanup_expired_demos(clinics_log: list[dict[str, Any]]) -> None:
+    cutoff = datetime.utcnow().date() - timedelta(days=DEMO_RETENTION_DAYS)
+    for c in clinics_log:
+        if c.get("paid"):
+            continue
+        date_str = c.get("date_added", "")
+        slug = c.get("slug", "")
+        if not date_str or not slug:
+            continue
+        try:
+            added = datetime.strptime(date_str, "%Y-%m-%d").date()
+        except ValueError:
+            continue
+        if added < cutoff:
+            target = DOCS_CLINICS_DIR / slug
+            if target.exists() and target.is_dir():
+                shutil.rmtree(target)
+                print(f"Cleaned expired demo: {slug}")
 
 
 def normalize_phone(raw_phone: str, country_code: str) -> str | None:
@@ -275,7 +281,8 @@ def build_outreach_pitch(clinic_name: str, city: str, demo_url: str, country_cod
     )
 
 
-def send_telegram_clinic(bot_token: str, chat_id: str, clinic: dict[str, Any], demo_url: str) -> None:
+def send_telegram_clinic(bot_token: str, chat_id: str, clinic: dict[str, Any]) -> None:
+    demo_url = clinic["demo_url"]
     pitch = build_outreach_pitch(clinic["name"], clinic["city"], demo_url, clinic["country"])
     wa_outreach_url = f"https://wa.me/{clinic['phone']}?text={urllib.parse.quote(pitch)}"
     text = (
@@ -302,20 +309,33 @@ def get_pages_base_url() -> str:
     return f"https://{owner}.github.io/{name}"
 
 
+def send_pending_notifications() -> None:
+    if not PENDING_TG_PATH.exists():
+        print("No pending notifications.")
+        return
+    tg_token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+    tg_chat_id = os.environ["TELEGRAM_CHAT_ID"].strip()
+    pending = load_json(PENDING_TG_PATH, [])
+    for clinic in pending:
+        send_telegram_clinic(tg_token, tg_chat_id, clinic)
+        time.sleep(0.5)
+    print(f"Sent {len(pending)} Telegram notifications.")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--notify-only", action="store_true")
     args = parser.parse_args()
-    if args.dry_run:
-        print("DRY RUN OK")
+
+    if args.notify_only:
+        send_pending_notifications()
         return
 
     gemini_key = os.environ["GEMINI_API_KEY"].strip()
-    tg_token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
-    tg_chat_id = os.environ["TELEGRAM_CHAT_ID"].strip()
-
     client = genai.Client(api_key=gemini_key)
     clinics_log: list[dict[str, Any]] = load_json(LOG_PATH, [])
+    cleanup_expired_demos(clinics_log)
+
     seen_phones = {c["phone"] for c in clinics_log}
     seen_slugs = {c["slug"] for c in clinics_log}
     base_url = get_pages_base_url()
@@ -332,6 +352,7 @@ def main() -> None:
 
     added_ma = 0
     added_gulf = 0
+    newly_added: list[dict[str, Any]] = []
 
     for city_en, city_ar, country_code in targets:
         if country_code == "MA" and added_ma >= DAILY_QUOTA_MA:
@@ -358,6 +379,7 @@ def main() -> None:
                 "specialty": item.get("specialty", "طب الأسنان والتجميل").strip(),
                 "phone": phone,
                 "slug": slug,
+                "paid": False,
                 "treatments": item.get("treatments") or [
                     {"id": "1", "name": "استشارة وفحص", "name_alt": "Consultation", "price": "200"}
                 ],
@@ -372,14 +394,11 @@ def main() -> None:
             out_dir.mkdir(parents=True, exist_ok=True)
             (out_dir / "index.html").write_text(rendered, encoding="utf-8")
 
-            demo_url = f"{base_url}/clinics/{slug}/"
-            clinic["demo_url"] = demo_url
-
-            send_telegram_clinic(tg_token, tg_chat_id, clinic, demo_url)
-
+            clinic["demo_url"] = f"{base_url}/clinics/{slug}/"
             seen_phones.add(phone)
             seen_slugs.add(slug)
             clinics_log.append(clinic)
+            newly_added.append(clinic)
 
             if country_code == "MA":
                 added_ma += 1
@@ -392,6 +411,8 @@ def main() -> None:
                 break
 
     save_json(LOG_PATH, clinics_log)
+    if newly_added:
+        save_json(PENDING_TG_PATH, newly_added)
     print(f"Completed: added_ma={added_ma}, added_gulf={added_gulf}")
 
 
