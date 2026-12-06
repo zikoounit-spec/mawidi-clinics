@@ -158,5 +158,185 @@
     ],
     "date_added": "2026-12-06",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-zain-agadir-1de181/"
+  },
+  {
+    "name": "عيادات دنتين (Dentin Clinic)",
+    "city": "الخبر",
+    "country": "SA",
+    "specialty": "طب وجراحة الأسنان والجلدية",
+    "phone": "966534206222",
+    "slug": "dentin-clinic-khobar-a93e6c",
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Dental Scaling & Polishing",
+        "price": "180 ريال"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "750 ريال"
+      },
+      {
+        "id": "3",
+        "name": "حشوة كومبوزيت تجميلية",
+        "name_alt": "Composite Cosmetic Filling",
+        "price": "250 ريال"
+      },
+      {
+        "id": "4",
+        "name": "جلسة نضارة وليزر كربوني",
+        "name_alt": "Carbon Laser Facial",
+        "price": "300 ريال"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dentin-clinic-khobar-a93e6c/"
+  },
+  {
+    "name": "مجمع عيادات د. غسانة صادق للجلدية والليزر",
+    "city": "الخبر",
+    "country": "SA",
+    "specialty": "الجلدية والتجميل والعلاج بالليزر",
+    "phone": "966598918291",
+    "slug": "ghassana-sadik-clinic-a1b0c4",
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إزالة الشعر بالليزر كامل الجسم",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "450 ريال"
+      },
+      {
+        "id": "2",
+        "name": "جلسة ليزر فراكشنال للوجه",
+        "name_alt": "Fractional Laser Session",
+        "price": "550 ريال"
+      },
+      {
+        "id": "3",
+        "name": "جلسة سبكترا لتنقية وتفتيح البشرة",
+        "name_alt": "Spectra Laser Treatment",
+        "price": "350 ريال"
+      },
+      {
+        "id": "4",
+        "name": "حقن البوتوكس لإزالة التجاعيد",
+        "name_alt": "Botox Injections",
+        "price": "900 ريال"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/ghassana-sadik-clinic-a1b0c4/"
+  },
+  {
+    "name": "عيادات سفن ستارز",
+    "city": "جدة",
+    "country": "SA",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "966555089103",
+    "slug": "seven-stars-clinic-0bb66a",
+    "treatments": [
+      {
+        "id": "1",
+        "name": "حقن البوتوكس للتجاعيد",
+        "name_alt": "Botox Injections",
+        "price": "1200 ريال"
+      },
+      {
+        "id": "2",
+        "name": "حقن الفيلر للوجه",
+        "name_alt": "Dermal Fillers",
+        "price": "1400 ريال"
+      },
+      {
+        "id": "3",
+        "name": "جلسة هيدرافاشيل لتنظيف البشرة",
+        "name_alt": "HydraFacial Treatment",
+        "price": "450 ريال"
+      },
+      {
+        "id": "4",
+        "name": "جلسة ليزر كربوني للوجه",
+        "name_alt": "Carbon Laser Peel",
+        "price": "350 ريال"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/seven-stars-clinic-0bb66a/"
+  },
+  {
+    "name": "عيادات أسنان د. إبراهيم مسعود",
+    "city": "جدة",
+    "country": "SA",
+    "specialty": "طب وتجميل الأسنان",
+    "phone": "966556781999",
+    "slug": "dr-ibrahim-masoud-dental-118059",
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف وتلميع الأسنان وإزالة الجير",
+        "name_alt": "Dental Scaling and Polishing",
+        "price": "250 ريال"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بجهاز زووم",
+        "name_alt": "Zoom Teeth Whitening",
+        "price": "850 ريال"
+      },
+      {
+        "id": "3",
+        "name": "عدسات الفينير التجميلية (للسن)",
+        "name_alt": "Cosmetic Dental Veneers",
+        "price": "1100 ريال"
+      },
+      {
+        "id": "4",
+        "name": "حشوة تجميلية كمبوزيت",
+        "name_alt": "Composite Cosmetic Filling",
+        "price": "300 ريال"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-ibrahim-masoud-dental-118059/"
+  },
+  {
+    "name": "عيادات ماريز",
+    "city": "جدة",
+    "country": "SA",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "966509554553",
+    "slug": "mareez-clinics-018792",
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إزالة الشعر بالليزر (جسم كامل)",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "600 ريال"
+      },
+      {
+        "id": "2",
+        "name": "جلسة بلازما لنضارة الوجه (PRP)",
+        "name_alt": "Platelet-Rich Plasma Facial",
+        "price": "650 ريال"
+      },
+      {
+        "id": "3",
+        "name": "جلسة توريد وتقشير الشفايف",
+        "name_alt": "Lip Laser Rejuvenation",
+        "price": "300 ريال"
+      },
+      {
+        "id": "4",
+        "name": "ميزوثيرابي لتجديد ونضارة البشرة",
+        "name_alt": "Facial Mesotherapy",
+        "price": "400 ريال"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/mareez-clinics-018792/"
   }
 ]
