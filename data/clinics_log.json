@@ -1,1 +1,162 @@
-[]
+[
+  {
+    "name": "Centre Dentaire Almoustakbal",
+    "city": "الدار البيضاء",
+    "country": "MA",
+    "specialty": "طب الأسنان التجميلي",
+    "phone": "212619384105",
+    "slug": "centre-dentaire-almoustakbal-9f6241",
+    "treatments": [
+      {
+        "name": "استشارة وفحص شامل",
+        "name_alt": "Consultation",
+        "price": "200 درهم"
+      },
+      {
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Blanchiment Laser",
+        "price": "1500 درهم"
+      },
+      {
+        "name": "زراعة وتقويم الأسنان",
+        "name_alt": "Implant / Orthodontie",
+        "price": "حسب الحالة"
+      },
+      {
+        "name": "تنظيف وعلاج اللثة",
+        "name_alt": "Détartrage",
+        "price": "400 درهم"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-almoustakbal-9f6241/"
+  },
+  {
+    "name": "Centre Dentaire Daoui",
+    "city": "الرباط",
+    "country": "MA",
+    "specialty": "طب الأسنان العام والتجميلي",
+    "phone": "212700113131",
+    "slug": "centre-dentaire-daoui-ba91ac",
+    "treatments": [
+      {
+        "name": "استشارة وفحص شامل",
+        "name_alt": "Consultation",
+        "price": "200 درهم"
+      },
+      {
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Blanchiment Laser",
+        "price": "1500 درهم"
+      },
+      {
+        "name": "زراعة وتقويم الأسنان",
+        "name_alt": "Implant / Orthodontie",
+        "price": "حسب الحالة"
+      },
+      {
+        "name": "تنظيف وعلاج اللثة",
+        "name_alt": "Détartrage",
+        "price": "400 درهم"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-daoui-ba91ac/"
+  },
+  {
+    "name": "Centre Dentaire Dr. Tamsouri Boutaina",
+    "city": "الرباط",
+    "country": "MA",
+    "specialty": "طب الأسنان التجميلي وتقويم الأسنان والجراحة",
+    "phone": "212609143496",
+    "slug": "centre-dentaire-dr-tamsouri-boutaina-ef3278",
+    "treatments": [
+      {
+        "name": "استشارة وفحص شامل",
+        "name_alt": "Consultation",
+        "price": "200 درهم"
+      },
+      {
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Blanchiment Laser",
+        "price": "1500 درهم"
+      },
+      {
+        "name": "زراعة وتقويم الأسنان",
+        "name_alt": "Implant / Orthodontie",
+        "price": "حسب الحالة"
+      },
+      {
+        "name": "تنظيف وعلاج اللثة",
+        "name_alt": "Détartrage",
+        "price": "400 درهم"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-dr-tamsouri-boutaina-ef3278/"
+  },
+  {
+    "name": "Cabinet dentaire Dr. Asmae Hammadi",
+    "city": "فاس",
+    "country": "MA",
+    "specialty": "طب الأسنان التجميلي والزراعة",
+    "phone": "212606250650",
+    "slug": "cabinet-dentaire-dr-asmae-hammadi-117568",
+    "treatments": [
+      {
+        "name": "استشارة وفحص شامل",
+        "name_alt": "Consultation",
+        "price": "200 درهم"
+      },
+      {
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Blanchiment Laser",
+        "price": "1500 درهم"
+      },
+      {
+        "name": "زراعة وتقويم الأسنان",
+        "name_alt": "Implant / Orthodontie",
+        "price": "حسب الحالة"
+      },
+      {
+        "name": "تنظيف وعلاج اللثة",
+        "name_alt": "Détartrage",
+        "price": "400 درهم"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/cabinet-dentaire-dr-asmae-hammadi-117568/"
+  },
+  {
+    "name": "Centre Dentaire Zain Agadir",
+    "city": "أكادير",
+    "country": "MA",
+    "specialty": "طب الأسنان التجميلي والزراعة",
+    "phone": "212641063438",
+    "slug": "centre-dentaire-zain-agadir-1de181",
+    "treatments": [
+      {
+        "name": "استشارة وفحص شامل",
+        "name_alt": "Consultation",
+        "price": "200 درهم"
+      },
+      {
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Blanchiment Laser",
+        "price": "1500 درهم"
+      },
+      {
+        "name": "زراعة وتقويم الأسنان",
+        "name_alt": "Implant / Orthodontie",
+        "price": "حسب الحالة"
+      },
+      {
+        "name": "تنظيف وعلاج اللثة",
+        "name_alt": "Détartrage",
+        "price": "400 درهم"
+      }
+    ],
+    "date_added": "2026-12-06",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-zain-agadir-1de181/"
+  }
+]
