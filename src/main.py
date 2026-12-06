@@ -3,10 +3,11 @@ import hashlib
 import html
 import json
 import os
+import random
 import re
 import time
 import urllib.parse
-from datetime import date, datetime
+from datetime import datetime
 from pathlib import Path
 from typing import Any
 
@@ -32,6 +33,9 @@ GEMINI_MODELS = [
     "gemini-3.5-flash-lite",
 ]
 
+DAILY_QUOTA_MA = 10
+DAILY_QUOTA_GULF = 5
+
 MOROCCO_CITIES = [
     ("Casablanca", "الدار البيضاء"),
     ("Rabat", "الرباط"),
@@ -39,15 +43,28 @@ MOROCCO_CITIES = [
     ("Marrakech", "مراكش"),
     ("Fes", "فاس"),
     ("Agadir", "أكادير"),
+    ("Tetouan", "تطوان"),
+    ("Meknes", "مكناس"),
+    ("Kenitra", "القنيطرة"),
+    ("Oujda", "وجدة"),
+    ("Mohammedia", "المحمدية"),
+    ("El Jadida", "الجديدة"),
+    ("Nador", "الناظور"),
+    ("Beni Mellal", "بني ملال"),
 ]
 
 GULF_CITIES = [
     ("Riyadh", "الرياض", "SA"),
     ("Jeddah", "جدة", "SA"),
+    ("Dammam", "الدمام", "SA"),
+    ("Khobar", "الخبر", "SA"),
     ("Dubai", "دبي", "AE"),
     ("Abu Dhabi", "أبوظبي", "AE"),
+    ("Sharjah", "الشارقة", "AE"),
     ("Doha", "الدوحة", "QA"),
     ("Kuwait City", "الكويت", "KW"),
+    ("Manama", "المنامة", "BH"),
+    ("Muscat", "مسقط", "OM"),
 ]
 
 PHONE_REGEX = {
@@ -56,7 +73,26 @@ PHONE_REGEX = {
     "AE": re.compile(r"^9715\d{8}$"),
     "QA": re.compile(r"^974[3567]\d{7}$"),
     "KW": re.compile(r"^965[569]\d{7}$"),
+    "BH": re.compile(r"^973[36]\d{7}$"),
+    "OM": re.compile(r"^968[79]\d{7}$"),
 }
+
+MA_QUERY_TEMPLATES = [
+    "عيادة أسنان {city_ar} واتساب 06 OR 07",
+    "تقويم وزراعة الأسنان {city_ar} 06 OR 07",
+    "مركز تجميل وليزر {city_ar} واتساب 06 OR 07",
+    "centre dentaire {city_en} whatsapp 06 OR 07",
+    "orthodontiste implant dentaire {city_en} 06 OR 07",
+    "clinique esthetique laser dermatologue {city_en} 06 OR 07",
+]
+
+GULF_QUERY_TEMPLATES = [
+    "عيادة أسنان {city_ar} واتساب",
+    "عيادة تقويم وزراعة أسنان {city_ar} واتساب",
+    "عيادة جلدية وليزر وتجميل {city_ar} واتساب",
+    "dental clinic {city_en} whatsapp booking",
+    "aesthetic dermatology laser clinic {city_en} whatsapp",
+]
 
 
 def load_json(path: Path, default: Any) -> Any:
@@ -70,24 +106,6 @@ def save_json(path: Path, data: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-
-
-def get_or_init_start_date() -> date:
-    state = load_json(STATE_PATH, {})
-    if not state.get("start_date"):
-        state["start_date"] = datetime.utcnow().strftime("%Y-%m-%d")
-        save_json(STATE_PATH, state)
-    return datetime.strptime(state["start_date"], "%Y-%m-%d").date()
-
-
-def get_daily_quotas(start_date: date, today: date | None = None) -> dict[str, int]:
-    ref_day = today or datetime.utcnow().date()
-    days = max(0, (ref_day - start_date).days)
-    if days < 30:
-        return {"MA": 10, "GULF": 0}
-    if days < 60:
-        return {"MA": 10, "GULF": 5}
-    return {"MA": 5, "GULF": 10}
 
 
 def normalize_phone(raw_phone: str, country_code: str) -> str | None:
@@ -107,8 +125,8 @@ def normalize_phone(raw_phone: str, country_code: str) -> str | None:
             digits = code + digits[1:]
         elif digits.startswith("5") and len(digits) == 9:
             digits = code + digits
-    elif country_code in ("QA", "KW"):
-        code = "974" if country_code == "QA" else "965"
+    elif country_code in ("QA", "KW", "BH", "OM"):
+        code = {"QA": "974", "KW": "965", "BH": "973", "OM": "968"}[country_code]
         if len(digits) == 8:
             digits = code + digits
     pattern = PHONE_REGEX.get(country_code)
@@ -121,7 +139,7 @@ def make_ascii_slug(name: str, phone: str) -> str:
     return f"{base[:36]}-{short_hash}" if base else f"clinic-{short_hash}"
 
 
-def fetch_overpass_clinics(city_en: str, limit: int = 20) -> list[dict[str, str]]:
+def fetch_overpass_clinics(city_en: str, limit: int = 25) -> list[dict[str, str]]:
     query = (
         f'[out:json][timeout:20];'
         f'area["name:en"="{city_en}"]->.searchArea;'
@@ -143,18 +161,18 @@ def fetch_overpass_clinics(city_en: str, limit: int = 20) -> list[dict[str, str]
                 results.append({"name": name, "phone": phone, "website": website, "source": "osm"})
     except Exception:
         pass
+    random.shuffle(results)
     return results
 
 
 def fetch_ddg_clinics(city_ar: str, city_en: str, country_code: str) -> list[dict[str, str]]:
-    queries = [
-        f"عيادة أسنان {city_ar} واتساب 06 OR 07" if country_code == "MA" else f"عيادة أسنان وتجميل {city_ar} واتساب 05",
-        f"centre dentaire esthetique {city_en} whatsapp" if country_code == "MA" else f"dental aesthetic clinic {city_en} whatsapp",
-    ]
+    pool = MA_QUERY_TEMPLATES if country_code == "MA" else GULF_QUERY_TEMPLATES
+    chosen = random.sample(pool, k=min(3, len(pool)))
     results: list[dict[str, str]] = []
     try:
         with DDGS() as ddgs:
-            for q in queries:
+            for tpl in chosen:
+                q = tpl.format(city_ar=city_ar, city_en=city_en)
                 for item in ddgs.text(q, max_results=8):
                     results.append({
                         "title": item.get("title", ""),
@@ -164,6 +182,7 @@ def fetch_ddg_clinics(city_ar: str, city_en: str, country_code: str) -> list[dic
                     })
     except Exception:
         pass
+    random.shuffle(results)
     return results
 
 
@@ -176,16 +195,19 @@ def qualify_with_gemini(
 ) -> list[dict[str, Any]]:
     if not raw_candidates or needed <= 0:
         return []
-    currency = {"MA": "درهم", "SA": "ريال", "AE": "درهم إماراتي", "QA": "ريال قطري", "KW": "د.ك"}.get(country_code, "درهم")
+    currency = {
+        "MA": "درهم", "SA": "ريال", "AE": "درهم إماراتي",
+        "QA": "ريال قطري", "KW": "د.ك", "BH": "د.ب", "OM": "ر.ع",
+    }.get(country_code, "درهم")
     prompt = (
         f"أنت محلل بيانات طبية صارم. أمامك نتائج خام لعيادات في {city_ar} ({country_code}).\n"
         f"استخرج فقط العيادات الحقيقية المؤهلة (بحد أقصى {needed}) التي تحقق: "
-        f"(1) عيادة أسنان أو تجميل طبي برقم هاتف محمول واضح (تجاهل الأرضي). "
+        f"(1) عيادة أسنان أو تجميل طبي/ليزر برقم هاتف محمول واضح (تجاهل الأرضي). "
         f"(2) بدون موقع حجز إلكتروني متطور. "
         f"(3) خصص 4 خدمات وأسعاراً تقديرية بالعملة ({currency}) حسب تخصص كل عيادة.\n"
         f'أرجع مصفوفة JSON فقط: [{{"name":"","phone":"","specialty":"","slug_hint":"ascii-name",'
         f'"treatments":[{{"id":"1","name":"","name_alt":"","price":""}}]}}]\n'
-        f"البيانات:\n{json.dumps(raw_candidates[:20], ensure_ascii=False)}"
+        f"البيانات:\n{json.dumps(raw_candidates[:24], ensure_ascii=False)}"
     )
     for model_name in GEMINI_MODELS:
         for attempt in range(2):
@@ -293,31 +315,31 @@ def main() -> None:
     tg_chat_id = os.environ["TELEGRAM_CHAT_ID"].strip()
 
     client = genai.Client(api_key=gemini_key)
-    start_date = get_or_init_start_date()
-    quotas = get_daily_quotas(start_date)
     clinics_log: list[dict[str, Any]] = load_json(LOG_PATH, [])
     seen_phones = {c["phone"] for c in clinics_log}
     seen_slugs = {c["slug"] for c in clinics_log}
     base_url = get_pages_base_url()
 
-    targets: list[tuple[str, str, str, int]] = []
-    if quotas["MA"] > 0:
-        for city_en, city_ar in MOROCCO_CITIES:
-            targets.append((city_en, city_ar, "MA", quotas["MA"]))
-    if quotas["GULF"] > 0:
-        for city_en, city_ar, c_code in GULF_CITIES:
-            targets.append((city_en, city_ar, c_code, quotas["GULF"]))
+    ma_cities = list(MOROCCO_CITIES)
+    gulf_cities = list(GULF_CITIES)
+    random.shuffle(ma_cities)
+    random.shuffle(gulf_cities)
+
+    targets: list[tuple[str, str, str]] = (
+        [(e, a, "MA") for e, a in ma_cities]
+        + [(e, a, c) for e, a, c in gulf_cities]
+    )
 
     added_ma = 0
     added_gulf = 0
 
-    for city_en, city_ar, country_code, _ in targets:
-        if country_code == "MA" and added_ma >= quotas["MA"]:
+    for city_en, city_ar, country_code in targets:
+        if country_code == "MA" and added_ma >= DAILY_QUOTA_MA:
             continue
-        if country_code != "MA" and added_gulf >= quotas["GULF"]:
+        if country_code != "MA" and added_gulf >= DAILY_QUOTA_GULF:
             continue
 
-        remaining = quotas["MA"] - added_ma if country_code == "MA" else quotas["GULF"] - added_gulf
+        remaining = DAILY_QUOTA_MA - added_ma if country_code == "MA" else DAILY_QUOTA_GULF - added_gulf
         raw = fetch_overpass_clinics(city_en) + fetch_ddg_clinics(city_ar, city_en, country_code)
         qualified = qualify_with_gemini(client, raw, city_ar, country_code, min(remaining, 4))
 
@@ -364,8 +386,8 @@ def main() -> None:
             else:
                 added_gulf += 1
 
-            if (country_code == "MA" and added_ma >= quotas["MA"]) or (
-                country_code != "MA" and added_gulf >= quotas["GULF"]
+            if (country_code == "MA" and added_ma >= DAILY_QUOTA_MA) or (
+                country_code != "MA" and added_gulf >= DAILY_QUOTA_GULF
             ):
                 break
 
@@ -375,4 +397,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-    
