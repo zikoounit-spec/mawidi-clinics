@@ -75,8 +75,7 @@ def save_json(path: Path, data: Any) -> None:
 def get_or_init_start_date() -> date:
     state = load_json(STATE_PATH, {})
     if not state.get("start_date"):
-        today_str = datetime.utcnow().strftime("%Y-%m-%d")
-        state["start_date"] = today_str
+        state["start_date"] = datetime.utcnow().strftime("%Y-%m-%d")
         save_json(STATE_PATH, state)
     return datetime.strptime(state["start_date"], "%Y-%m-%d").date()
 
@@ -97,7 +96,6 @@ def normalize_phone(raw_phone: str, country_code: str) -> str | None:
     digits = re.sub(r"\D", "", str(raw_phone))
     if digits.startswith("00"):
         digits = digits[2:]
-
     if country_code == "MA":
         if digits.startswith("0") and len(digits) == 10:
             digits = "212" + digits[1:]
@@ -113,38 +111,27 @@ def normalize_phone(raw_phone: str, country_code: str) -> str | None:
         code = "974" if country_code == "QA" else "965"
         if len(digits) == 8:
             digits = code + digits
-
     pattern = PHONE_REGEX.get(country_code)
-    if pattern and pattern.match(digits):
-        return digits
-    return None
+    return digits if (pattern and pattern.match(digits)) else None
 
 
 def make_ascii_slug(name: str, phone: str) -> str:
     base = re.sub(r"[^a-z0-9]+", "-", (name or "").lower()).strip("-")
     short_hash = hashlib.md5(phone.encode("utf-8")).hexdigest()[:6]
-    if base:
-        return f"{base[:36]}-{short_hash}"
-    return f"clinic-{short_hash}"
+    return f"{base[:36]}-{short_hash}" if base else f"clinic-{short_hash}"
 
 
 def fetch_overpass_clinics(city_en: str, limit: int = 20) -> list[dict[str, str]]:
-    query = f"""
-    [out:json][timeout:20];
-    area["name:en"="{city_en}"]->.searchArea;
-    (
-      node["amenity"~"dentist|clinic"](area.searchArea);
-      way["amenity"~"dentist|clinic"](area.searchArea);
-    );
-    out center {limit};
-    """
+    query = (
+        f'[out:json][timeout:20];'
+        f'area["name:en"="{city_en}"]->.searchArea;'
+        f'(node["amenity"~"dentist|clinic"](area.searchArea);'
+        f'way["amenity"~"dentist|clinic"](area.searchArea););'
+        f'out center {limit};'
+    )
     results: list[dict[str, str]] = []
     try:
-        resp = requests.post(
-            "https://overpass-api.de/api/interpreter",
-            data={"data": query},
-            timeout=25,
-        )
+        resp = requests.post("https://overpass-api.de/api/interpreter", data={"data": query}, timeout=25)
         if resp.status_code != 200:
             return results
         for el in resp.json().get("elements", []):
@@ -153,14 +140,7 @@ def fetch_overpass_clinics(city_en: str, limit: int = 20) -> list[dict[str, str]
             phone = tags.get("phone") or tags.get("contact:phone") or tags.get("contact:whatsapp")
             website = tags.get("website") or tags.get("contact:website") or ""
             if name and phone and not website:
-                results.append(
-                    {
-                        "name": name,
-                        "phone": phone,
-                        "website": website,
-                        "source": "osm",
-                    }
-                )
+                results.append({"name": name, "phone": phone, "website": website, "source": "osm"})
     except Exception:
         pass
     return results
@@ -176,14 +156,12 @@ def fetch_ddg_clinics(city_ar: str, city_en: str, country_code: str) -> list[dic
         with DDGS() as ddgs:
             for q in queries:
                 for item in ddgs.text(q, max_results=8):
-                    results.append(
-                        {
-                            "title": item.get("title", ""),
-                            "snippet": item.get("body", ""),
-                            "url": item.get("href", ""),
-                            "source": "ddg",
-                        }
-                    )
+                    results.append({
+                        "title": item.get("title", ""),
+                        "snippet": item.get("body", ""),
+                        "url": item.get("href", ""),
+                        "source": "ddg",
+                    })
     except Exception:
         pass
     return results
@@ -198,9 +176,203 @@ def qualify_with_gemini(
 ) -> list[dict[str, Any]]:
     if not raw_candidates or needed <= 0:
         return []
+    currency = {"MA": "درهم", "SA": "ريال", "AE": "درهم إماراتي", "QA": "ريال قطري", "KW": "د.ك"}.get(country_code, "درهم")
+    prompt = (
+        f"أنت محلل بيانات طبية صارم. أمامك نتائج خام لعيادات في {city_ar} ({country_code}).\n"
+        f"استخرج فقط العيادات الحقيقية المؤهلة (بحد أقصى {needed}) التي تحقق: "
+        f"(1) عيادة أسنان أو تجميل طبي برقم هاتف محمول واضح (تجاهل الأرضي). "
+        f"(2) بدون موقع حجز إلكتروني متطور. "
+        f"(3) خصص 4 خدمات وأسعاراً تقديرية بالعملة ({currency}) حسب تخصص كل عيادة.\n"
+        f'أرجع مصفوفة JSON فقط: [{{"name":"","phone":"","specialty":"","slug_hint":"ascii-name",'
+        f'"treatments":[{{"id":"1","name":"","name_alt":"","price":""}}]}}]\n'
+        f"البيانات:\n{json.dumps(raw_candidates[:20], ensure_ascii=False)}"
+    )
+    for model_name in GEMINI_MODELS:
+        for attempt in range(2):
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0.25),
+                )
+                parsed = json.loads(response.text)
+                if isinstance(parsed, list):
+                    print(f"[{city_ar}] Used {model_name}: {len(parsed)} candidates")
+                    return parsed
+            except Exception as exc:
+                print(f"[{city_ar}] {model_name} attempt {attempt + 1} failed: {exc}")
+                time.sleep(3)
+    return []
 
-    currency = {
-        "MA": "درهم",
-        "SA": "ريال",
-        "AE": "درهم إماراتي",
-        "
+
+def render_clinic_page(clinic: dict[str, Any], country_code: str) -> str:
+    tpl = TEMPLATE_PATH.read_text(encoding="utf-8")
+    secondary_lang = "fr" if country_code == "MA" else "en"
+    maps_q = urllib.parse.quote(f"{clinic['name']} {clinic['city']}")
+    maps_url = f"https://www.google.com/maps/search/?api=1&query={maps_q}"
+    replacements = {
+        "{{CLINIC_NAME}}": html.escape(clinic["name"]),
+        "{{CLINIC_NAME_JS}}": json.dumps(clinic["name"], ensure_ascii=False),
+        "{{CITY}}": html.escape(clinic["city"]),
+        "{{SPECIALTY}}": html.escape(clinic["specialty"]),
+        "{{CLINIC_PHONE}}": clinic["phone"],
+        "{{MAPS_URL}}": maps_url,
+        "{{SECONDARY_LANG}}": secondary_lang,
+        "{{APPS_SCRIPT_URL}}": "",
+        "{{TREATMENTS_JSON}}": json.dumps(clinic["treatments"], ensure_ascii=False),
+    }
+    rendered = tpl
+    for k, v in replacements.items():
+        rendered = rendered.replace(k, v)
+    return rendered
+
+
+def validate_rendered_html(rendered: str, phone: str) -> bool:
+    if "{{" in rendered or "}}" in rendered:
+        return False
+    if f"https://wa.me/{phone}" not in rendered and f'CLINIC_PHONE = "{phone}"' not in rendered:
+        return False
+    return len(rendered) >= 500
+
+
+def build_outreach_pitch(clinic_name: str, city: str, demo_url: str, country_code: str) -> str:
+    if country_code == "MA":
+        return (
+            "السلام عليكم دكتور،\n"
+            f"لاحظت عند البحث عن {clinic_name} في {city} أن المريض يحتاج ينتظر الرد يدوياً في الرسائل لمعرفة الأوقات المتاحة، وهذا يضيّع غالباً مرضى يتواصلون مساءً أو وقت ضغط العيادة.\n\n"
+            "جهزت لك مثالاً جاهزاً باسم عيادتك يختار فيه المريض الخدمة والساعة المتاحة فقط (مع إغلاق الساعات المحجوزة تلقائياً)، لتصل بياناته مرتبة مباشرة إلى واتساب الاستقبال وتُحفظ في سجل العيادة:\n"
+            f"{demo_url}\n\n"
+            "جرّبه من هاتفك في 10 ثوانٍ؛ إذا رأيت أنه يريح الاستقبال ويمنع ضياع المرضى أخبرني لنربطه برقمكم، وإذا لم يكن ضمن أولوياتكم حالياً يمكنك تجاهل الرسالة بكل رحابة صدر."
+        )
+    return (
+        "السلام عليكم دكتور،\n"
+        f"لاحظت عند مراجعة حضور {clinic_name} في {city} أن حجز المواعيد يتم بالرد اليدوي على الرسائل، وهو ما يسبب أحياناً ضياع مراجعين يتواصلون خارج أوقات الدوام أو وقت انشغال الاستقبال.\n\n"
+        "أعددت لك نموذجاً تجريبياً باسم عيادتك يتيح للمراجع اختيار الخدمة والوقت المتاح فقط (دون تضارب مواعيد)، لتصل تفاصيله مرتبة مباشرة إلى واتساب الاستقبال وسجل العيادة:\n"
+        f"{demo_url}\n\n"
+        "يمكنك تجربته على جوالك خلال 10 ثوانٍ؛ إن رأيته مفيداً لعيادتك يسعدني تفعيله لكم، وإن لم يكن ضمن أولوياتكم حالياً فأعتذر على الإزعاج."
+    )
+
+
+def send_telegram_clinic(bot_token: str, chat_id: str, clinic: dict[str, Any], demo_url: str) -> None:
+    pitch = build_outreach_pitch(clinic["name"], clinic["city"], demo_url, clinic["country"])
+    wa_outreach_url = f"https://wa.me/{clinic['phone']}?text={urllib.parse.quote(pitch)}"
+    text = (
+        f"🏥 <b>{html.escape(clinic['name'])}</b>\n"
+        f"📍 {html.escape(clinic['city'])} ({clinic['country']}) | {html.escape(clinic['specialty'])}\n"
+        f"📱 <code>+{clinic['phone']}</code>\n\n"
+        f"🔗 <a href=\"{html.escape(demo_url)}\">معاينة نموذج العيادة</a>\n"
+        f"💬 <a href=\"{html.escape(wa_outreach_url)}\">إرسال العرض على واتساب الآن</a>"
+    )
+    resp = requests.post(
+        f"https://api.telegram.org/bot{bot_token}/sendMessage",
+        json={"chat_id": chat_id, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True},
+        timeout=20,
+    )
+    resp.raise_for_status()
+
+
+def get_pages_base_url() -> str:
+    env_url = os.getenv("PAGES_BASE_URL", "").strip().rstrip("/")
+    if env_url:
+        return env_url
+    repo = os.getenv("GITHUB_REPOSITORY", "zikoounit-spec/mawidi-clinics")
+    owner, name = repo.split("/", 1)
+    return f"https://{owner}.github.io/{name}"
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args()
+    if args.dry_run:
+        print("DRY RUN OK")
+        return
+
+    gemini_key = os.environ["GEMINI_API_KEY"].strip()
+    tg_token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+    tg_chat_id = os.environ["TELEGRAM_CHAT_ID"].strip()
+
+    client = genai.Client(api_key=gemini_key)
+    start_date = get_or_init_start_date()
+    quotas = get_daily_quotas(start_date)
+    clinics_log: list[dict[str, Any]] = load_json(LOG_PATH, [])
+    seen_phones = {c["phone"] for c in clinics_log}
+    seen_slugs = {c["slug"] for c in clinics_log}
+    base_url = get_pages_base_url()
+
+    targets: list[tuple[str, str, str, int]] = []
+    if quotas["MA"] > 0:
+        for city_en, city_ar in MOROCCO_CITIES:
+            targets.append((city_en, city_ar, "MA", quotas["MA"]))
+    if quotas["GULF"] > 0:
+        for city_en, city_ar, c_code in GULF_CITIES:
+            targets.append((city_en, city_ar, c_code, quotas["GULF"]))
+
+    added_ma = 0
+    added_gulf = 0
+
+    for city_en, city_ar, country_code, _ in targets:
+        if country_code == "MA" and added_ma >= quotas["MA"]:
+            continue
+        if country_code != "MA" and added_gulf >= quotas["GULF"]:
+            continue
+
+        remaining = quotas["MA"] - added_ma if country_code == "MA" else quotas["GULF"] - added_gulf
+        raw = fetch_overpass_clinics(city_en) + fetch_ddg_clinics(city_ar, city_en, country_code)
+        qualified = qualify_with_gemini(client, raw, city_ar, country_code, min(remaining, 4))
+
+        for item in qualified:
+            phone = normalize_phone(item.get("phone", ""), country_code)
+            if not phone or phone in seen_phones:
+                continue
+            slug = make_ascii_slug(item.get("slug_hint", ""), phone)
+            if slug in seen_slugs:
+                continue
+
+            clinic = {
+                "name": item.get("name", "عيادة خاصة").strip(),
+                "city": city_ar,
+                "country": country_code,
+                "specialty": item.get("specialty", "طب الأسنان والتجميل").strip(),
+                "phone": phone,
+                "slug": slug,
+                "treatments": item.get("treatments") or [
+                    {"id": "1", "name": "استشارة وفحص", "name_alt": "Consultation", "price": "200"}
+                ],
+                "date_added": datetime.utcnow().strftime("%Y-%m-%d"),
+            }
+
+            rendered = render_clinic_page(clinic, country_code)
+            if not validate_rendered_html(rendered, phone):
+                continue
+
+            out_dir = DOCS_CLINICS_DIR / slug
+            out_dir.mkdir(parents=True, exist_ok=True)
+            (out_dir / "index.html").write_text(rendered, encoding="utf-8")
+
+            demo_url = f"{base_url}/clinics/{slug}/"
+            clinic["demo_url"] = demo_url
+
+            send_telegram_clinic(tg_token, tg_chat_id, clinic, demo_url)
+
+            seen_phones.add(phone)
+            seen_slugs.add(slug)
+            clinics_log.append(clinic)
+
+            if country_code == "MA":
+                added_ma += 1
+            else:
+                added_gulf += 1
+
+            if (country_code == "MA" and added_ma >= quotas["MA"]) or (
+                country_code != "MA" and added_gulf >= quotas["GULF"]
+            ):
+                break
+
+    save_json(LOG_PATH, clinics_log)
+    print(f"Completed: added_ma={added_ma}, added_gulf={added_gulf}")
+
+
+if __name__ == "__main__":
+    main()
+    
