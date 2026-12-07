@@ -523,5 +523,190 @@
     ],
     "date_added": "2026-12-06",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/joseph-derm-426dd6/"
+  },
+  {
+    "name": "مركز الشامي لطب الأسنان - د. ماهر الأحمد",
+    "city": "الدوحة",
+    "country": "QA",
+    "specialty": "طب الأسنان وزراعة الأسنان",
+    "phone": "97450188821",
+    "slug": "al-shami-dental-maher-alahmad-b9189c",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "زراعة الأسنان",
+        "name_alt": "Dental Implant",
+        "price": "5000 ريال قطري"
+      },
+      {
+        "id": "2",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Scaling and Polishing",
+        "price": "350 ريال قطري"
+      },
+      {
+        "id": "3",
+        "name": "علاج عصب الأسنان",
+        "name_alt": "Root Canal Treatment",
+        "price": "1200 ريال قطري"
+      },
+      {
+        "id": "4",
+        "name": "تركيبات الزيركون التجميلية",
+        "name_alt": "Zirconia Crown",
+        "price": "1800 ريال قطري"
+      }
+    ],
+    "date_added": "2026-12-07",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/al-shami-dental-maher-alahmad-b9189c/"
+  },
+  {
+    "name": "عيادة جرين هيلث للأسنان (Green Health Dental Clinic)",
+    "city": "الدوحة",
+    "country": "QA",
+    "specialty": "طب وتجميل الأسنان",
+    "phone": "97470767086",
+    "slug": "green-health-dental-clinic-c9c657",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "فحص وتنظيف الأسنان الشامل",
+        "name_alt": "Dental Checkup and Cleaning",
+        "price": "300 ريال قطري"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "1400 ريال قطري"
+      },
+      {
+        "id": "3",
+        "name": "حشوة تجميلية للأسنان",
+        "name_alt": "Composite Dental Filling",
+        "price": "400 ريال قطري"
+      },
+      {
+        "id": "4",
+        "name": "خلع ضرس العقل",
+        "name_alt": "Wisdom Tooth Extraction",
+        "price": "750 ريال قطري"
+      }
+    ],
+    "date_added": "2026-12-07",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/green-health-dental-clinic-c9c657/"
+  },
+  {
+    "name": "مركز الخليج لطب الأسنان (Gulf Dental Center)",
+    "city": "الدوحة",
+    "country": "QA",
+    "specialty": "طب وتقويم الأسنان",
+    "phone": "97450659603",
+    "slug": "gulf-dental-center-c82874",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف وتلميع الأسنان",
+        "name_alt": "Teeth Cleaning and Polishing",
+        "price": "350 ريال قطري"
+      },
+      {
+        "id": "2",
+        "name": "ابتسامة هوليود (فينير)",
+        "name_alt": "Porcelain Veneers",
+        "price": "1600 ريال قطري"
+      },
+      {
+        "id": "3",
+        "name": "تقويم الأسنان المعدني",
+        "name_alt": "Metal Orthodontic Braces",
+        "price": "7500 ريال قطري"
+      },
+      {
+        "id": "4",
+        "name": "علاج أسنان الأطفال",
+        "name_alt": "Pediatric Dental Care",
+        "price": "300 ريال قطري"
+      }
+    ],
+    "date_added": "2026-12-07",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/gulf-dental-center-c82874/"
+  },
+  {
+    "name": "Best Dentist",
+    "city": "دبي",
+    "country": "AE",
+    "specialty": "عيادة أسنان",
+    "phone": "971543843669",
+    "slug": "best-dentist-dubai-abcbf2",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Teeth Cleaning",
+        "price": "350 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "1200 درهم"
+      },
+      {
+        "id": "3",
+        "name": "حشو تجميلي",
+        "name_alt": "Composite Filling",
+        "price": "450 درهم"
+      },
+      {
+        "id": "4",
+        "name": "علاج عصب الأسنان",
+        "name_alt": "Root Canal Treatment",
+        "price": "1500 درهم"
+      }
+    ],
+    "date_added": "2026-12-07",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/best-dentist-dubai-abcbf2/"
+  },
+  {
+    "name": "DSMC Aesthetic & Laser Clinic",
+    "city": "دبي",
+    "country": "AE",
+    "specialty": "عيادة تجميل وليزر",
+    "phone": "971564123283",
+    "slug": "dsmc-aesthetic-clinic-9bedf8",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إزالة الشعر بالليزر للجسم بالكامل",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "999 درهم"
+      },
+      {
+        "id": "2",
+        "name": "جلسة هيدرا فيشل لتنظيف البشرة",
+        "name_alt": "HydraFacial Treatment",
+        "price": "600 درهم"
+      },
+      {
+        "id": "3",
+        "name": "حقن البوتكس للتجاعيد",
+        "name_alt": "Botox Injections",
+        "price": "1200 درهم"
+      },
+      {
+        "id": "4",
+        "name": "فلتر الشفايف والوجه",
+        "name_alt": "Dermal Fillers",
+        "price": "1500 درهم"
+      }
+    ],
+    "date_added": "2026-12-07",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dsmc-aesthetic-clinic-9bedf8/"
   }
 ]
