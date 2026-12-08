@@ -708,5 +708,264 @@
     ],
     "date_added": "2026-12-07",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dsmc-aesthetic-clinic-9bedf8/"
+  },
+  {
+    "name": "طبيب أسنان مراكش محاميد",
+    "city": "مراكش",
+    "country": "MA",
+    "specialty": "عيادة أسنان",
+    "phone": "212600902217",
+    "slug": "dentist-marrakech-mhamid-f603ef",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Dental Scaling",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حشو الأسنان التجميلي",
+        "name_alt": "Composite Filling",
+        "price": "400 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تقويم الأسنان المعدني",
+        "name_alt": "Metal Braces",
+        "price": "6000 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "1500 درهم"
+      }
+    ],
+    "date_added": "2026-12-08",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dentist-marrakech-mhamid-f603ef/"
+  },
+  {
+    "name": "عيادة طب الأسنان زعيري",
+    "city": "مراكش",
+    "country": "MA",
+    "specialty": "عيادة أسنان",
+    "phone": "212607635431",
+    "slug": "dental-zairi-marrakech-ffcdd5",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "فحص وعיادة الأسنان الشامل",
+        "name_alt": "Comprehensive Dental Exam",
+        "price": "200 درهم"
+      },
+      {
+        "id": "2",
+        "name": "خلع ضرس العقل",
+        "name_alt": "Wisdom Tooth Extraction",
+        "price": "800 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تركيب تلبيسة زركونيا",
+        "name_alt": "Zirconia Crown",
+        "price": "2500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "علاج عصب الأسنان",
+        "name_alt": "Root Canal Treatment",
+        "price": "1200 درهم"
+      }
+    ],
+    "date_added": "2026-12-08",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dental-zairi-marrakech-ffcdd5/"
+  },
+  {
+    "name": "عيادة دكتورة إيديتا جلدية وتجميل وليزر",
+    "city": "الكويت",
+    "country": "KW",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "96566015220",
+    "slug": "dr-edita-derma-clinic-706da8",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "حقن البوتكس",
+        "name_alt": "Botox Injections",
+        "price": "80 د.ك"
+      },
+      {
+        "id": "2",
+        "name": "حقن الفيلر التجميلي",
+        "name_alt": "Dermal Fillers",
+        "price": "110 د.ك"
+      },
+      {
+        "id": "3",
+        "name": "جلسة ديرمابن لعلاج البشرة والكلف",
+        "name_alt": "Dermapen Microneedling",
+        "price": "45 د.ك"
+      },
+      {
+        "id": "4",
+        "name": "توريد وتفتيح بالليزر",
+        "name_alt": "Laser Lip & Skin Brightening",
+        "price": "55 د.ك"
+      }
+    ],
+    "date_added": "2026-12-08",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-edita-derma-clinic-706da8/"
+  },
+  {
+    "name": "أبولو كلينك - عيادة الجلدية والتجميل",
+    "city": "الكويت",
+    "country": "KW",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "96597894621",
+    "slug": "apollo-clinic-dermatology-8ab829",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "استشارة وعلاج حب الشباب وتصبغات البشرة",
+        "name_alt": "Acne & Pigmentation Dermatology Treatment",
+        "price": "30 د.ك"
+      },
+      {
+        "id": "2",
+        "name": "علاج تساقط الشعر",
+        "name_alt": "Hair Loss Mesotherapy / PRP",
+        "price": "65 د.ك"
+      },
+      {
+        "id": "3",
+        "name": "حقن البوتكس والفيلر",
+        "name_alt": "Botox & Filler Aesthetics",
+        "price": "95 د.ك"
+      },
+      {
+        "id": "4",
+        "name": "جلسة ليزر لنضارة وتوحيد لون البشرة",
+        "name_alt": "Laser Skin Rejuvenation",
+        "price": "60 د.ك"
+      }
+    ],
+    "date_added": "2026-12-08",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/apollo-clinic-dermatology-8ab829/"
+  },
+  {
+    "name": "عيادة سمايل لطب الأسنان",
+    "city": "الرياض",
+    "country": "SA",
+    "specialty": "طب وتجميل الأسنان",
+    "phone": "966552218888",
+    "slug": "smile-dental-clinic-b6c7c7",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Teeth Scaling and Polishing",
+        "price": "250 ريال"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "850 ريال"
+      },
+      {
+        "id": "3",
+        "name": "حشوة أسنان تجميلية",
+        "name_alt": "Cosmetic Composite Filling",
+        "price": "300 ريال"
+      },
+      {
+        "id": "4",
+        "name": "استشارة وفحص شامل للأسنان",
+        "name_alt": "Dental Consultation and Checkup",
+        "price": "150 ريال"
+      }
+    ],
+    "date_added": "2026-12-08",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/smile-dental-clinic-b6c7c7/"
+  },
+  {
+    "name": "مجمع مستشارك المتقدم لطب الأسنان",
+    "city": "الرياض",
+    "country": "SA",
+    "specialty": "زراعة وتقويم وتجميل الأسنان",
+    "phone": "966538626220",
+    "slug": "moustashark-dental-6ae7b2",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "زراعة سن واحد",
+        "name_alt": "Single Tooth Implant",
+        "price": "3500 ريال"
+      },
+      {
+        "id": "2",
+        "name": "تقويم الأسنان المعدني",
+        "name_alt": "Metal Dental Braces",
+        "price": "4500 ريال"
+      },
+      {
+        "id": "3",
+        "name": "علاج وسحب عصب الأسنان",
+        "name_alt": "Root Canal Treatment",
+        "price": "750 ريال"
+      },
+      {
+        "id": "4",
+        "name": "ابتسامة هوليود - عدسة فينير للسن",
+        "name_alt": "Porcelain Veneer Per Tooth",
+        "price": "1200 ريال"
+      }
+    ],
+    "date_added": "2026-12-08",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/moustashark-dental-6ae7b2/"
+  },
+  {
+    "name": "مركز الصفا لطب الأسنان",
+    "city": "المنامة",
+    "country": "BH",
+    "specialty": "طب الأسنان",
+    "phone": "97333709455",
+    "slug": "al-safa-dental-center-1a0e09",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف وتلميع الأسنان وإزالة الجير",
+        "name_alt": "Dental Scaling and Polishing",
+        "price": "20 د.ب"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "65 د.ب"
+      },
+      {
+        "id": "3",
+        "name": "حشوة أسنان تجميلية",
+        "name_alt": "Composite Dental Filling",
+        "price": "25 د.ب"
+      },
+      {
+        "id": "4",
+        "name": "علاج عصب الأسنان",
+        "name_alt": "Root Canal Treatment",
+        "price": "75 د.ب"
+      }
+    ],
+    "date_added": "2026-12-08",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/al-safa-dental-center-1a0e09/"
   }
 ]
