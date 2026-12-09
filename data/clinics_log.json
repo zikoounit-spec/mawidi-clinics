@@ -967,5 +967,338 @@
     ],
     "date_added": "2026-12-08",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/al-safa-dental-center-1a0e09/"
+  },
+  {
+    "name": "Efficience Dentaire",
+    "city": "الدار البيضاء",
+    "country": "MA",
+    "specialty": "طب وتجميل الأسنان",
+    "phone": "212607197075",
+    "slug": "efficience-dentaire-e38547",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إزالة الجير وتنظيف الأسنان",
+        "name_alt": "Détartrage et polissage dentaire",
+        "price": "350 درهم"
+      },
+      {
+        "id": "2",
+        "name": "علاج تسوس وحشو الأسنان التجميلي",
+        "name_alt": "Traitement de carie et obturation composite",
+        "price": "450 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان بالعيادة",
+        "name_alt": "Blanchiment dentaire au fauteuil",
+        "price": "1800 درهم"
+      },
+      {
+        "id": "4",
+        "name": "علاج الجذور وسحب العصب",
+        "name_alt": "Traitement endodontique (dévitalisation)",
+        "price": "800 درهم"
+      }
+    ],
+    "date_added": "2026-12-09",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/efficience-dentaire-e38547/"
+  },
+  {
+    "name": "Cabinet Dentaire Elallam",
+    "city": "فاس",
+    "country": "MA",
+    "specialty": "طب وجراحة الأسنان",
+    "phone": "212668290489",
+    "slug": "cabinet-dentaire-elallam-417ccc",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "استشارة وفحص الأسنان",
+        "name_alt": "Consultation dentaire",
+        "price": "200 درهم"
+      },
+      {
+        "id": "2",
+        "name": "إزالة الجير وتنظيف الأسنان",
+        "name_alt": "Détartrage et polissage",
+        "price": "350 درهم"
+      },
+      {
+        "id": "3",
+        "name": "حشو تجميلي للأسنان",
+        "name_alt": "Soin conservateur (Composite)",
+        "price": "400 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تبييض الأسنان",
+        "name_alt": "Blanchiment dentaire",
+        "price": "2500 درهم"
+      }
+    ],
+    "date_added": "2026-12-09",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/cabinet-dentaire-elallam-417ccc/"
+  },
+  {
+    "name": "Clinique Dentaire Zanzibar",
+    "city": "فاس",
+    "country": "MA",
+    "specialty": "طب وزراعة وتقويم الأسنان",
+    "phone": "212660661881",
+    "slug": "clinique-dentaire-zanzibar-40f5ec",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "زراعة الأسنان",
+        "name_alt": "Implant dentaire",
+        "price": "7500 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تقويم الأسنان",
+        "name_alt": "Orthodontie",
+        "price": "12000 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تنظيف وإزالة الجير",
+        "name_alt": "Détartrage",
+        "price": "350 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تركيب تاج خزفي",
+        "name_alt": "Couronne céramique",
+        "price": "3000 درهم"
+      }
+    ],
+    "date_added": "2026-12-09",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/clinique-dentaire-zanzibar-40f5ec/"
+  },
+  {
+    "name": "تقويم الأسنان بني ملال",
+    "city": "بني ملال",
+    "country": "MA",
+    "specialty": "تقويم وجراحة الأسنان",
+    "phone": "212607541633",
+    "slug": "orthodontie-beni-mellal-f5722a",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تقويم الأسنان المعدني الثابت",
+        "name_alt": "Appareil dentaire métallique",
+        "price": "12000 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تقويم الأسنان الشفاف",
+        "name_alt": "Aligneurs invisibles",
+        "price": "22000 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تنظيف وتلميع الأسنان",
+        "name_alt": "Détartrage et polissage",
+        "price": "350 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تبييض الأسنان بالعيادة",
+        "name_alt": "Blanchiment dentaire au fauteuil",
+        "price": "1800 درهم"
+      }
+    ],
+    "date_added": "2026-12-09",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/orthodontie-beni-mellal-f5722a/"
+  },
+  {
+    "name": "عيادة الابتسامة لطب الأسنان (Smile Dental Clinic)",
+    "city": "مسقط",
+    "country": "OM",
+    "specialty": "طب وجراحة الأسنان",
+    "phone": "96899785613",
+    "slug": "smile-dental-clinic-muscat-292a3a",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف وتلميع الأسنان",
+        "name_alt": "Teeth Cleaning & Polishing",
+        "price": "20 ر.ع"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "70 ر.ع"
+      },
+      {
+        "id": "3",
+        "name": "علاج عصب وجذور الأسنان",
+        "name_alt": "Root Canal Treatment",
+        "price": "85 ر.ع"
+      },
+      {
+        "id": "4",
+        "name": "حشوة كمبوزيت تجميلية",
+        "name_alt": "Composite Filling",
+        "price": "25 ر.ع"
+      }
+    ],
+    "date_added": "2026-12-09",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/smile-dental-clinic-muscat-292a3a/"
+  },
+  {
+    "name": "عيادة ديرماجلو (Dermaglow Clinic)",
+    "city": "مسقط",
+    "country": "OM",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "96871777373",
+    "slug": "dermaglow-clinic-muscat-821a98",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "جلسة إزالة الشعر بالليزر كامل الجسم",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "55 ر.ع"
+      },
+      {
+        "id": "2",
+        "name": "حقن البوتوكس لمنطقة الجبهة والتجاعيد",
+        "name_alt": "Botox Injections",
+        "price": "75 ر.ع"
+      },
+      {
+        "id": "3",
+        "name": "حقن الفيلر (1 مل)",
+        "name_alt": "Dermal Filler 1ml",
+        "price": "95 ر.ع"
+      },
+      {
+        "id": "4",
+        "name": "جلسة هيدرافاشيال متقدمة",
+        "name_alt": "HydraFacial Treatment",
+        "price": "35 ر.ع"
+      }
+    ],
+    "date_added": "2026-12-09",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dermaglow-clinic-muscat-821a98/"
+  },
+  {
+    "name": "عيادات سحر الابتسامة لطب الأسنان (Smile's Charm Dental Clinics)",
+    "city": "مسقط",
+    "country": "OM",
+    "specialty": "طب وجراحة الأسنان",
+    "phone": "96891922005",
+    "slug": "smiles-charm-dental-clinic-4f80f8",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "فحص شامل وتنظيف الجير",
+        "name_alt": "Dental Checkup & Scaling",
+        "price": "18 ر.ع"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالقوالب المنزلية",
+        "name_alt": "Home Bleaching Kit",
+        "price": "50 ر.ع"
+      },
+      {
+        "id": "3",
+        "name": "خلع ضرس بسيط",
+        "name_alt": "Simple Tooth Extraction",
+        "price": "20 ر.ع"
+      },
+      {
+        "id": "4",
+        "name": "تركيب تاج بورسلين/زركون",
+        "name_alt": "Zirconia Crown",
+        "price": "90 ر.ع"
+      }
+    ],
+    "date_added": "2026-12-09",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/smiles-charm-dental-clinic-4f80f8/"
+  },
+  {
+    "name": "مركز محمد لتقويم وتخصصات الأسنان",
+    "city": "مسقط",
+    "country": "OM",
+    "specialty": "تقويم وطب الأسنان التخصصي",
+    "phone": "96895682080",
+    "slug": "mohammad-orthodontic-center-cf1fac",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "استشارة وخطة علاج تقويم الأسنان",
+        "name_alt": "Orthodontic Consultation",
+        "price": "15 ر.ع"
+      },
+      {
+        "id": "2",
+        "name": "دفعة أولى تقويم معدني تقليدي",
+        "name_alt": "Metal Braces Down Payment",
+        "price": "250 ر.ع"
+      },
+      {
+        "id": "3",
+        "name": "تقويم الأسنان الشفاف",
+        "name_alt": "Clear Aligners",
+        "price": "900 ر.ع"
+      },
+      {
+        "id": "4",
+        "name": "تثبيت تقويم الأسنان (ريتينر)",
+        "name_alt": "Orthodontic Retainer",
+        "price": "45 ر.ع"
+      }
+    ],
+    "date_added": "2026-12-09",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/mohammad-orthodontic-center-cf1fac/"
+  },
+  {
+    "name": "عيادة شمس لطب الأسنان (Shams Clinic)",
+    "city": "الكويت",
+    "country": "KW",
+    "specialty": "طب وجراحة الأسنان",
+    "phone": "96566664163",
+    "slug": "shams-clinic-987a94",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف وتلميع الأسنان وإزالة الجير",
+        "name_alt": "Dental Scaling & Polishing",
+        "price": "20 د.ك"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالليزر / زووم",
+        "name_alt": "Zoom Teeth Whitening",
+        "price": "45 د.ك"
+      },
+      {
+        "id": "3",
+        "name": "حشوة أسنان تجميلية كمبوزيت",
+        "name_alt": "Composite Dental Filling",
+        "price": "25 د.ك"
+      },
+      {
+        "id": "4",
+        "name": "علاج عصب وجذور السن",
+        "name_alt": "Root Canal Treatment",
+        "price": "60 د.ك"
+      }
+    ],
+    "date_added": "2026-12-09",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/shams-clinic-987a94/"
   }
 ]
