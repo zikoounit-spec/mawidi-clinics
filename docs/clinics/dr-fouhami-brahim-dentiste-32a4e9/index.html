@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr Fouhami Brahim Dentiste | الحجز الفوري</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0284c7;
+      --primary-dark: #0369a1;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --success: #16a34a;
+      --danger-bg: #fee2e2;
+      --danger-text: #991b1b;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Tajawal', sans-serif; background: var(--bg); color: var(--text); padding: 16px; }
+    .container { max-width: 480px; margin: 0 auto; background: var(--card); border-radius: 22px; overflow: hidden; box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08); border: 1px solid var(--border); }
+    .header { background: linear-gradient(135deg, #0369a1 0%, #0284c7 100%); color: #ffffff; padding: 22px 20px; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 8px; }
+    .badge { background: rgba(255, 255, 255, 0.2); padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .lang-btn { background: #ffffff; color: var(--primary-dark); border: none; border-radius: 999px; padding: 4px 12px; font-family: inherit; font-weight: 700; font-size: 12px; cursor: pointer; }
+    .header h1 { margin: 0 0 6px; font-size: 22px; font-weight: 800; }
+    .header p { margin: 0; font-size: 14px; opacity: 0.92; }
+    .trust-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; font-size: 12px; font-weight: 700; opacity: 0.95; }
+    .map-link { display: inline-block; margin-top: 10px; color: #e0f2fe; font-size: 13px; font-weight: 700; text-decoration: underline; }
+    .demo-banner { background: #fef3c7; color: #92400e; font-size: 12px; font-weight: 700; padding: 8px 14px; text-align: center; border-bottom: 1px solid #fde68a; }
+    .body { padding: 20px; }
+    .section-title { font-size: 15px; font-weight: 800; margin: 16px 0 8px; color: #0c4a6e; }
+    .section-title:first-child { margin-top: 0; }
+    .treatments { display: grid; gap: 8px; }
+    .t-item { border: 1.5px solid var(--border); border-radius: 12px; padding: 12px 14px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: 0.15s; background: #ffffff; }
+    .t-item.active { border-color: var(--primary); background: #f0f9ff; box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.12); }
+    .t-name { font-weight: 700; font-size: 14px; }
+    .t-price { font-size: 13px; font-weight: 800; color: var(--primary-dark); }
+    .input, select { width: 100%; padding: 12px 14px; border: 1.5px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 14px; background: #ffffff; color: var(--text); margin-bottom: 10px; }
+    .slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+    .slot { padding: 10px 6px; border: 1.5px solid var(--border); border-radius: 10px; text-align: center; font-size: 13px; font-weight: 700; cursor: pointer; background: #ffffff; }
+    .slot.active { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+    .slot.booked { background: var(--danger-bg); color: var(--danger-text); border-color: #fecaca; cursor: not-allowed; text-decoration: line-through; opacity: 0.78; }
+    .submit-btn { width: 100%; padding: 14px; border: none; border-radius: 14px; background: var(--success); color: #ffffff; font-family: inherit; font-size: 16px; font-weight: 800; cursor: pointer; box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25); }
+    .submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+    .note { margin-top: 10px; text-align: center; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="top-bar">
+        <span class="badge" id="specBadge">عيادة أسنان</span>
+        <button class="lang-btn" id="langToggle" type="button">FR</button>
+      </div>
+      <h1 id="clinicName">Dr Fouhami Brahim Dentiste</h1>
+      <p id="clinicCity">المحمدية</p>
+      <div class="trust-row">
+        <span>★ حجز مؤكد فوري</span>
+        <span>• بدون انتظار</span>
+      </div>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Dr%20Fouhami%20Brahim%20Dentiste%20%D8%A7%D9%84%D9%85%D8%AD%D9%85%D8%AF%D9%8A%D8%A9" target="_blank" rel="noopener" id="mapLabel">موقع العيادة على خرائط جوجل</a>
+    </div>
+
+    <div class="demo-banner" id="demoBanner">
+      وضع المعاينة: عند التفعيل تُقرأ الأسعار والعروض حياً من جدول العيادة مع منع تضارب المواعيد
+    </div>
+
+    <div class="body">
+      <div class="section-title" id="lblTreatment">1. اختر الخدمة المطلوبة</div>
+      <div class="treatments" id="treatmentList"></div>
+
+      <div class="section-title" id="lblDate">2. اختر اليوم والساعة المناسبة</div>
+      <select id="dateSelect"></select>
+      <div class="slots" id="slotGrid"></div>
+
+      <div class="section-title" id="lblInfo">3. معلومات المريض</div>
+      <input class="input" id="patientName" type="text" placeholder="الاسم الكامل" required />
+      <input class="input" id="patientPhone" type="tel" placeholder="رقم الهاتف / الواتساب" required />
+
+      <button class="submit-btn" id="bookBtn" type="button">تأكيد الحجز عبر واتساب</button>
+      <div class="note" id="footerNote">سيتم فتح واتساب العيادة مباشرة برسالة حجز مرتبة</div>
+    </div>
+  </div>
+
+  <script>
+    const CLINIC_NAME = "Dr Fouhami Brahim Dentiste";
+    const CLINIC_PHONE = "212643535805";
+    const SECONDARY_LANG = "fr";
+    const APPS_SCRIPT_URL = "";
+    const META_PIXEL_ID = "";
+    let TREATMENTS = [{"id": "1", "name": "التنظيف وإزالة الجير", "name_alt": "Nettoyage dentaire", "price": "300 درهم"}, {"id": "2", "name": "حشو الأسنان التجميلي", "name_alt": "Plombage esthétique", "price": "450 درهم"}, {"id": "3", "name": "تبييض الأسنان", "name_alt": "Blanchiment dentaire", "price": "2000 درهم"}, {"id": "4", "name": "زراعة الأسنان", "name_alt": "Implant dentaire", "price": "7000 درهم"}];
+    const ALL_SLOTS = ["09:30", "10:30", "11:30", "14:30", "15:30", "16:30"];
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const adServiceParam = (urlParams.get("service") || "").trim().toLowerCase();
+
+    let currentLang = "ar";
+    let selectedIndex = 0;
+    let selectedSlot = "";
+    let bookedSlots = [];
+
+    if (META_PIXEL_ID) {
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+      (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', META_PIXEL_ID); fbq('track', 'PageView');
+    }
+
+    const dict = {
+      ar: { dir: "rtl", map: "موقع العيادة على خرائط جوجل", demo: "وضع المعاينة: عند التفعيل تُقرأ الأسعار والعروض حياً من جدول العيادة مع منع تضارب المواعيد", t1: "1. اختر الخدمة المطلوبة", t2: "2. اختر اليوم والساعة المناسبة", t3: "3. معلومات المريض", namePh: "الاسم الكامل", phonePh: "رقم الهاتف / الواتساب", btn: "تأكيد الحجز عبر واتساب", note: "سيتم فتح واتساب العيادة مباشرة برسالة حجز مرتبة", bookedLabel: "محجوز", alertMissing: "يرجى اختيار الساعة وإدخال الاسم ورقم الهاتف." },
+      fr: { dir: "ltr", map: "Voir la clinique sur Google Maps", demo: "Mode démo : tarifs dynamiques liés à Google Sheets + blocage automatique des créneaux", t1: "1. Choisissez le soin souhaité", t2: "2. Choisissez le jour et l'heure", t3: "3. Vos coordonnées", namePh: "Nom complet", phonePh: "Numéro de téléphone / WhatsApp", btn: "Confirmer sur WhatsApp", note: "WhatsApp s'ouvrira avec votre demande de rendez-vous prête", bookedLabel: "Réservé", alertMissing: "Veuillez choisir un créneau et saisir votre nom et téléphone." },
+      en: { dir: "ltr", map: "View Clinic on Google Maps", demo: "Demo Mode: Live pricing from Google Sheets + automatic slot locking", t1: "1. Select Treatment", t2: "2. Select Date & Time", t3: "3. Patient Details", namePh: "Full Name", phonePh: "Phone / WhatsApp Number", btn: "Confirm via WhatsApp", note: "WhatsApp will open directly with your structured appointment details", bookedLabel: "Booked", alertMissing: "Please select a time slot and enter your name and phone." }
+    };
+
+    const langBtn = document.getElementById("langToggle");
+    langBtn.textContent = SECONDARY_LANG === "fr" ? "FR" : "EN";
+    if (APPS_SCRIPT_URL) document.getElementById("demoBanner").style.display = "none";
+
+    function matchAdService() {
+      if (!adServiceParam || !TREATMENTS.length) return;
+      const idx = TREATMENTS.findIndex((item, i) =>
+        String(item.id || (i + 1)).toLowerCase() === adServiceParam ||
+        (item.name || "").toLowerCase().includes(adServiceParam) ||
+        (item.name_alt || "").toLowerCase().includes(adServiceParam)
+      );
+      if (idx !== -1) selectedIndex = idx;
+    }
+
+    function renderTreatments() {
+      const box = document.getElementById("treatmentList");
+      box.textContent = "";
+      TREATMENTS.forEach((item, idx) => {
+        const div = document.createElement("div");
+        div.className = "t-item" + (idx === selectedIndex ? " active" : "");
+        const label = currentLang === "ar" ? (item.name || "") : (item.name_alt || item.name || "");
+
+        const nameSpan = document.createElement("span");
+        nameSpan.className = "t-name";
+        nameSpan.textContent = label;
+
+        const priceSpan = document.createElement("span");
+        priceSpan.className = "t-price";
+        priceSpan.textContent = item.price || "";
+
+        div.appendChild(nameSpan);
+        div.appendChild(priceSpan);
+        div.onclick = () => {
+          selectedIndex = idx;
+          renderTreatments();
+        };
+        box.appendChild(div);
+      });
+    }
+
+    function populateDates() {
+      const sel = document.getElementById("dateSelect");
+      sel.textContent = "";
+      const today = new Date();
+      for (let i = 0; i < 7; i++) {
+        const d = new Date(today);
+        d.setDate(today.getDate() + i);
+        const iso = d.toISOString().slice(0, 10);
+        const opt = document.createElement("option");
+        opt.value = iso;
+        opt.textContent = iso;
+        sel.appendChild(opt);
+      }
+    }
+
+    async function loadLiveData(isInit) {
+      const date = document.getElementById("dateSelect").value;
+      selectedSlot = "";
+      if (!APPS_SCRIPT_URL) {
+        bookedSlots = ["10:30", "15:30"];
+        matchAdService();
+        renderTreatments();
+        renderSlots();
+        return;
+      }
+      try {
+        const action = isInit ? "init" : "booked";
+        const res = await fetch(`${APPS_SCRIPT_URL}?action=${action}&date=${encodeURIComponent(date)}`);
+        const json = await res.json();
+        if (isInit && Array.isArray(json.services) && json.services.length) {
+          TREATMENTS = json.services;
+          matchAdService();
+          renderTreatments();
+        }
+        bookedSlots = Array.isArray(json.booked) ? json.booked : [];
+      } catch (e) {
+        bookedSlots = [];
+      }
+      renderSlots();
+    }
+
+    function renderSlots() {
+      const grid = document.getElementById("slotGrid");
+      grid.textContent = "";
+      const t = dict[currentLang];
+      ALL_SLOTS.forEach(slot => {
+        const isBooked = bookedSlots.includes(slot);
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "slot" + (isBooked ? " booked" : "");
+        btn.textContent = isBooked ? `${slot} (${t.bookedLabel})` : slot;
+        btn.disabled = isBooked;
+        if (!isBooked) {
+          btn.onclick = () => {
+            document.querySelectorAll(".slot").forEach(el => el.classList.remove("active"));
+            btn.classList.add("active");
+            selectedSlot = slot;
+          };
+        }
+        grid.appendChild(btn);
+      });
+    }
+
+    function applyLang() {
+      const t = dict[currentLang];
+      document.documentElement.dir = t.dir;
+      document.documentElement.lang = currentLang;
+      document.getElementById("mapLabel").textContent = t.map;
+      document.getElementById("demoBanner").textContent = t.demo;
+      document.getElementById("lblTreatment").textContent = t.t1;
+      document.getElementById("lblDate").textContent = t.t2;
+      document.getElementById("lblInfo").textContent = t.t3;
+      document.getElementById("patientName").placeholder = t.namePh;
+      document.getElementById("patientPhone").placeholder = t.phonePh;
+      document.getElementById("bookBtn").textContent = t.btn;
+      document.getElementById("footerNote").textContent = t.note;
+      langBtn.textContent = currentLang === "ar" ? SECONDARY_LANG.toUpperCase() : "AR";
+      renderTreatments();
+      renderSlots();
+    }
+
+    langBtn.onclick = () => {
+      currentLang = currentLang === "ar" ? SECONDARY_LANG : "ar";
+      applyLang();
+    };
+
+    document.getElementById("dateSelect").onchange = () => loadLiveData(false);
+
+    document.getElementById("bookBtn").onclick = async () => {
+      const t = dict[currentLang];
+      const name = document.getElementById("patientName").value.trim();
+      const phone = document.getElementById("patientPhone").value.trim();
+      const date = document.getElementById("dateSelect").value;
+      const item = TREATMENTS[selectedIndex] || { name: "استشارة", price: "" };
+      const selectedTreatment = currentLang === "ar" ? item.name : (item.name_alt || item.name);
+      const selectedPrice = item.price || "";
+
+      if (!selectedSlot || !name || !phone) {
+        alert(t.alertMissing);
+        return;
+      }
+
+      if (window.fbq && META_PIXEL_ID) fbq('track', 'Lead');
+
+      if (APPS_SCRIPT_URL) {
+        try {
+          const btn = document.getElementById("bookBtn");
+          btn.disabled = true;
+          await fetch(APPS_SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              date: date, time: selectedSlot, name: name,
+              phone: phone, treatment: selectedTreatment, price: selectedPrice
+            })
+          });
+          btn.disabled = false;
+        } catch (e) {}
+      }
+
+      const msg =
+        `السلام عليكم ${CLINIC_NAME}\n` +
+        `طلب حجز موعد جديد:\n` +
+        `- الاسم: ${name}\n` +
+        `- الهاتف: ${phone}\n` +
+        `- الخدمة: ${selectedTreatment} (${selectedPrice})\n` +
+        `- اليوم: ${date}\n` +
+        `- الساعة: ${selectedSlot}`;
+
+      window.open(`https://wa.me/${CLINIC_PHONE}?text=${encodeURIComponent(msg)}`, "_blank");
+    };
+
+    populateDates();
+    loadLiveData(true);
+  </script>
+</body>
+</html>

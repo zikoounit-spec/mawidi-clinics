@@ -1300,5 +1300,301 @@
     ],
     "date_added": "2026-12-09",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/shams-clinic-987a94/"
+  },
+  {
+    "name": "Dr. HADDAR NAHID",
+    "city": "وجدة",
+    "country": "MA",
+    "specialty": "عيادة أسنان",
+    "phone": "212622755266",
+    "slug": "dr-haddar-nahid-oujda-c0db2d",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Nettoyage dentaire",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حشو الأسنان التجميلي",
+        "name_alt": "Plombage esthétique",
+        "price": "400 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Blanchiment dentaire",
+        "price": "1500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "خلع سن عادي",
+        "name_alt": "Extraction dentaire",
+        "price": "250 درهم"
+      }
+    ],
+    "date_added": "2026-12-10",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-haddar-nahid-oujda-c0db2d/"
+  },
+  {
+    "name": "Jasmine Skin Clinic El Jadida",
+    "city": "الجديدة",
+    "country": "MA",
+    "specialty": "تجميل وعناية بالبشرة",
+    "phone": "212600000000",
+    "slug": "jasmine-skin-clinic-el-jadida-1c6738",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف البشرة هيدرافيشيال",
+        "name_alt": "Hydrafacial",
+        "price": "800 درهم"
+      },
+      {
+        "id": "2",
+        "name": "ميزوثيرابي للوجه",
+        "name_alt": "Microneedling",
+        "price": "600 درهم"
+      },
+      {
+        "id": "3",
+        "name": "إزالة الشعر بالليزر",
+        "name_alt": "Laser hair removal",
+        "price": "450 درهم"
+      },
+      {
+        "id": "4",
+        "name": "عناية بالرموش والعينين",
+        "name_alt": "Beauté du regard",
+        "price": "350 درهم"
+      }
+    ],
+    "date_added": "2026-12-10",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/jasmine-skin-clinic-el-jadida-1c6738/"
+  },
+  {
+    "name": "Dr Fouhami Brahim Dentiste",
+    "city": "المحمدية",
+    "country": "MA",
+    "specialty": "عيادة أسنان",
+    "phone": "212643535805",
+    "slug": "dr-fouhami-brahim-dentiste-32a4e9",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "التنظيف وإزالة الجير",
+        "name_alt": "Nettoyage dentaire",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حشو الأسنان التجميلي",
+        "name_alt": "Plombage esthétique",
+        "price": "450 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان",
+        "name_alt": "Blanchiment dentaire",
+        "price": "2000 درهم"
+      },
+      {
+        "id": "4",
+        "name": "زراعة الأسنان",
+        "name_alt": "Implant dentaire",
+        "price": "7000 درهم"
+      }
+    ],
+    "date_added": "2026-12-10",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-fouhami-brahim-dentiste-32a4e9/"
+  },
+  {
+    "name": "Riyadh dental clinic",
+    "city": "الرياض",
+    "country": "SA",
+    "specialty": "عيادة أسنان",
+    "phone": "966552487558",
+    "slug": "riyadh-dental-clinic-85778d",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "استشارة طبية",
+        "name_alt": "Medical Consultation",
+        "price": "150 ريال"
+      },
+      {
+        "id": "2",
+        "name": "حشو عصب",
+        "name_alt": "Root Filling",
+        "price": "900 ريال"
+      },
+      {
+        "id": "3",
+        "name": "تنظيف الجير",
+        "name_alt": "Tartar Removal",
+        "price": "250 ريال"
+      },
+      {
+        "id": "4",
+        "name": "توريد اللثة",
+        "name_alt": "Gum Bleaching",
+        "price": "1000 ريال"
+      }
+    ],
+    "date_added": "2026-12-10",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/riyadh-dental-clinic-85778d/"
+  },
+  {
+    "name": "مركز المنامة الطبي",
+    "city": "المنامة",
+    "country": "BH",
+    "specialty": "طب الأسنان وعلاج اللثة",
+    "phone": "97338830010",
+    "slug": "manama-medical-center-b22510",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Teeth Cleaning",
+        "price": "25 د.ب"
+      },
+      {
+        "id": "2",
+        "name": "حشو الأسنان التجميلي",
+        "name_alt": "Cosmetic Filling",
+        "price": "35 د.ب"
+      },
+      {
+        "id": "3",
+        "name": "علاج عصب الأسنان",
+        "name_alt": "Root Canal Treatment",
+        "price": "70 د.ب"
+      },
+      {
+        "id": "4",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "100 د.ب"
+      }
+    ],
+    "date_added": "2026-12-10",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/manama-medical-center-b22510/"
+  },
+  {
+    "name": "مجمع سنترل كير الطبي والتجميلي",
+    "city": "الخبر",
+    "country": "SA",
+    "specialty": "مجمع طبي وتجميلي",
+    "phone": "966531117087",
+    "slug": "central-care-khobar-e7484c",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إبرة بوتكس للوجه",
+        "name_alt": "Botox Injection",
+        "price": "999 ريال"
+      },
+      {
+        "id": "2",
+        "name": "إبرة فيلر للشفايف",
+        "name_alt": "Lip Filler Injection",
+        "price": "1200 ريال"
+      },
+      {
+        "id": "3",
+        "name": "جلسة بلازما للوجه PRP",
+        "name_alt": "PRP Facial Session",
+        "price": "500 ريال"
+      },
+      {
+        "id": "4",
+        "name": "تقويم الأسنان المعدني",
+        "name_alt": "Metal Dental Braces",
+        "price": "4500 ريال"
+      }
+    ],
+    "date_added": "2026-12-10",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/central-care-khobar-e7484c/"
+  },
+  {
+    "name": "مركز بريق الصحة الطبي",
+    "city": "الشارقة",
+    "country": "AE",
+    "specialty": "طب وتجميل الأسنان",
+    "phone": "971566963200",
+    "slug": "bareq-alseha-dental-054774",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف وتلميع الأسنان",
+        "name_alt": "Teeth Cleaning and Polishing",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "1000 درهم"
+      },
+      {
+        "id": "3",
+        "name": "حشو تجميلي",
+        "name_alt": "Composite Filling",
+        "price": "350 درهم"
+      },
+      {
+        "id": "4",
+        "name": "توريد اللثة",
+        "name_alt": "Gum Bleaching",
+        "price": "800 درهم"
+      }
+    ],
+    "date_added": "2026-12-10",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/bareq-alseha-dental-054774/"
+  },
+  {
+    "name": "عيادات اللوتس لتقويم الأسنان وتجميل الابتسامة",
+    "city": "الكويت",
+    "country": "KW",
+    "specialty": "طب الأسنان وتقويم الأسنان",
+    "phone": "96590000000",
+    "slug": "lotus-clinic-kuwait-dfcbfc",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "ابتسامة هوليود",
+        "name_alt": "Hollywood Smile",
+        "price": "1200 د.ك"
+      },
+      {
+        "id": "2",
+        "name": "تقويم الأسنان الشفاف",
+        "name_alt": "Clear Orthodontics",
+        "price": "800 د.ك"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان",
+        "name_alt": "Teeth Whitening",
+        "price": "70 د.ك"
+      },
+      {
+        "id": "4",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Dental Cleaning",
+        "price": "25 د.ك"
+      }
+    ],
+    "date_added": "2026-12-10",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/lotus-clinic-kuwait-dfcbfc/"
   }
 ]
