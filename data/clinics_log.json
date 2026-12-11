@@ -1596,5 +1596,412 @@
     ],
     "date_added": "2026-12-10",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/lotus-clinic-kuwait-dfcbfc/"
+  },
+  {
+    "name": "Centre Dentaire Bennani",
+    "city": "مراكش",
+    "country": "MA",
+    "specialty": "عيادة أسنان",
+    "phone": "212708030487",
+    "slug": "centre-dentaire-bennani-c1eb7e",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تركيب الوجوه التجميلية (فينير)",
+        "name_alt": "Veneers",
+        "price": "2500 درهم"
+      },
+      {
+        "id": "2",
+        "name": "ابتسامة هوليوود",
+        "name_alt": "Hollywood Smile",
+        "price": "25000 درهم"
+      },
+      {
+        "id": "3",
+        "name": "زراعة الأسنان",
+        "name_alt": "Dental implants",
+        "price": "6000 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تقويم الأسنان الشفاف",
+        "name_alt": "Invisalign",
+        "price": "15000 درهم"
+      }
+    ],
+    "date_added": "2026-12-11",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-bennani-c1eb7e/"
+  },
+  {
+    "name": "عيادة الدكتور مبروكي محمد",
+    "city": "وجدة",
+    "country": "MA",
+    "specialty": "طب الأسنان",
+    "phone": "212671802007",
+    "slug": "dr-mabrouki-mohamed-oujda-66ad59",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "كشف واستشارة طبية",
+        "name_alt": "Consultation",
+        "price": "200 درهم"
+      },
+      {
+        "id": "2",
+        "name": "علاج عصب الأسنان",
+        "name_alt": "Traitement endodontique",
+        "price": "700 درهم"
+      },
+      {
+        "id": "3",
+        "name": "خلع الضرس البسيط",
+        "name_alt": "Extraction dentaire simple",
+        "price": "300 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تركيب تاج خزفي",
+        "name_alt": "Couronne céramo-métallique",
+        "price": "2000 درهم"
+      }
+    ],
+    "date_added": "2026-12-11",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-mabrouki-mohamed-oujda-66ad59/"
+  },
+  {
+    "name": "عيادة إيليت سمايل - الدكتور حسام الدين رخليد (Elite Smile)",
+    "city": "وجدة",
+    "country": "MA",
+    "specialty": "زراعة وجراحة الأسنان وتجميلها",
+    "phone": "212624893027",
+    "slug": "elite-smile-dr-rhlid-oujda-1e258c",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "زراعة الأسنان",
+        "name_alt": "Implant dentaire",
+        "price": "6500 درهم"
+      },
+      {
+        "id": "2",
+        "name": "جراحة ضرس العقل المطمور",
+        "name_alt": "Extraction chirurgicale dent de sagesse",
+        "price": "1200 درهم"
+      },
+      {
+        "id": "3",
+        "name": "عدسات تجميل الأسنان (فينير)",
+        "name_alt": "Facettes dentaires",
+        "price": "3500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تطعيم عظام الفك",
+        "name_alt": "Greffe osseuse dentaire",
+        "price": "3000 درهم"
+      }
+    ],
+    "date_added": "2026-12-11",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/elite-smile-dr-rhlid-oujda-1e258c/"
+  },
+  {
+    "name": "Centre Dentaire les Orchidées Mohammedia",
+    "city": "المحمدية",
+    "country": "MA",
+    "specialty": "عيادة أسنان",
+    "phone": "212607868780",
+    "slug": "centre-dentaire-les-orchidees-mohamm-83b9b5",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Nettoyage dentaire",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حشو الأسنان التجميلي",
+        "name_alt": "Plombage esthétique",
+        "price": "400 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان",
+        "name_alt": "Blanchiment dentaire",
+        "price": "1500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "خلع سن عادية",
+        "name_alt": "Extraction dentaire",
+        "price": "250 درهم"
+      }
+    ],
+    "date_added": "2026-12-11",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-les-orchidees-mohamm-83b9b5/"
+  },
+  {
+    "name": "Centre Dentaire Kandil",
+    "city": "المحمدية",
+    "country": "MA",
+    "specialty": "عيادة أسنان ولثة",
+    "phone": "212611111111",
+    "slug": "centre-dentaire-kandil-010064",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "علاج أمراض اللثة",
+        "name_alt": "Parodontologie",
+        "price": "500 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تقويم الأسنان المعدني",
+        "name_alt": "Orthodontie métallique",
+        "price": "8000 درهم"
+      },
+      {
+        "id": "3",
+        "name": "فحص الأسنان الشامل",
+        "name_alt": "Consultation dentaire",
+        "price": "150 درهم"
+      },
+      {
+        "id": "4",
+        "name": "جراحة اللثة التجميلية",
+        "name_alt": "Chirurgie parodontale",
+        "price": "1200 درهم"
+      }
+    ],
+    "date_added": "2026-12-11",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-kandil-010064/"
+  },
+  {
+    "name": "Centre Dentaire Jaouhari",
+    "city": "المحمدية",
+    "country": "MA",
+    "specialty": "عيادة أسنان متكاملة",
+    "phone": "212622222222",
+    "slug": "centre-dentaire-jaouhari-0c7409",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تركيب جسر أسنان",
+        "name_alt": "Bridge dentaire",
+        "price": "3000 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حشو عصب الأضراس",
+        "name_alt": "Dévitalisation molaire",
+        "price": "1000 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تنظيف وتلميع الأسنان",
+        "name_alt": "Détartrage et polissage",
+        "price": "350 درهم"
+      },
+      {
+        "id": "4",
+        "name": "طقم أسنان متحرك",
+        "name_alt": "Prothèse amovible",
+        "price": "3500 درهم"
+      }
+    ],
+    "date_added": "2026-12-11",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-jaouhari-0c7409/"
+  },
+  {
+    "name": "مركز د. صباح الصقبان الطبي",
+    "city": "أبوظبي",
+    "country": "AE",
+    "specialty": "جلدية وليزر",
+    "phone": "971502132334",
+    "slug": "ssmc-abu-dhabi-d3979d",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إزالة الشعر بالليزر",
+        "name_alt": "Laser Hair Removal",
+        "price": "79 درهم"
+      },
+      {
+        "id": "2",
+        "name": "استشارة طبيب عام",
+        "name_alt": "General Practitioner Consultation",
+        "price": "50 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تخطيط القلب",
+        "name_alt": "ECG Test",
+        "price": "150 درهم"
+      },
+      {
+        "id": "4",
+        "name": "باقة الفحص الشامل",
+        "name_alt": "Comprehensive Checkup Package",
+        "price": "500 درهم"
+      }
+    ],
+    "date_added": "2026-12-11",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/ssmc-abu-dhabi-d3979d/"
+  },
+  {
+    "name": "عيادة دكتورة خديجة الزعابي للتجميل",
+    "city": "أبوظبي",
+    "country": "AE",
+    "specialty": "أمراض جلدية وتجميل",
+    "phone": "971564666614",
+    "slug": "dr-khadija-alzaabi-d975f4",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "استشارة تجميلية",
+        "name_alt": "Aesthetic Consultation",
+        "price": "500 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حقن بوتوكس",
+        "name_alt": "Botox Treatment",
+        "price": "1200 درهم"
+      },
+      {
+        "id": "3",
+        "name": "حقن فيلر",
+        "name_alt": "Dermal Fillers",
+        "price": "1500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "جلسة نضارة البشرة",
+        "name_alt": "Skin Rejuvenation Session",
+        "price": "800 درهم"
+      }
+    ],
+    "date_added": "2026-12-11",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-khadija-alzaabi-d975f4/"
+  },
+  {
+    "name": "عيادة أوركيد للأسنان",
+    "city": "جدة",
+    "country": "SA",
+    "specialty": "طب وتجميل الأسنان",
+    "phone": "966561807656",
+    "slug": "orchid-dental-70eb40",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "زراعة الأسنان",
+        "name_alt": "Dental Implants",
+        "price": "4500 ريال"
+      },
+      {
+        "id": "2",
+        "name": "تقويم الأسنان",
+        "name_alt": "Orthodontics & Braces",
+        "price": "6000 ريال"
+      },
+      {
+        "id": "3",
+        "name": "تجميل وتبييض الأسنان",
+        "name_alt": "Cosmetic Dental Care",
+        "price": "1200 ريال"
+      },
+      {
+        "id": "4",
+        "name": "طب أسنان الأطفال",
+        "name_alt": "Children's Dentistry",
+        "price": "350 ريال"
+      }
+    ],
+    "date_added": "2026-12-11",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/orchid-dental-70eb40/"
+  },
+  {
+    "name": "Blue Clinic",
+    "city": "الكويت",
+    "country": "KW",
+    "specialty": "ليزر وتجميل طبي",
+    "phone": "96599711818",
+    "slug": "blue-clinic-laser-47a7b2",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "ليزر إزالة الشعر (جسم كامل)",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "50 د.ك"
+      },
+      {
+        "id": "2",
+        "name": "ليزر إزالة الشعر (منطقة محددة)",
+        "name_alt": "Targeted Area Laser Hair Removal",
+        "price": "25 د.ك"
+      },
+      {
+        "id": "3",
+        "name": "جلسة ليزر كربوني للنضارة",
+        "name_alt": "Carbon Laser Facial",
+        "price": "35 د.ك"
+      },
+      {
+        "id": "4",
+        "name": "جلسة هيدرافيشل لتنظيف البشرة",
+        "name_alt": "HydraFacial Skin Treatment",
+        "price": "45 د.ك"
+      }
+    ],
+    "date_added": "2026-12-11",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/blue-clinic-laser-47a7b2/"
+  },
+  {
+    "name": "المركز الأيراني لطب الأسنان",
+    "city": "مسقط",
+    "country": "OM",
+    "specialty": "عيادة أسنان",
+    "phone": "96899204530",
+    "slug": "iraniandentalcenter-639a1b",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Teeth Cleaning",
+        "price": "25 ر.ع"
+      },
+      {
+        "id": "2",
+        "name": "حشوة تجميلية للأسنان",
+        "name_alt": "Cosmetic Filling",
+        "price": "30 ر.ع"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "90 ر.ع"
+      },
+      {
+        "id": "4",
+        "name": "علاج جذور الأسنان",
+        "name_alt": "Root Canal Treatment",
+        "price": "120 ر.ع"
+      }
+    ],
+    "date_added": "2026-12-11",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/iraniandentalcenter-639a1b/"
   }
 ]
