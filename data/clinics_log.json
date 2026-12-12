@@ -2003,5 +2003,153 @@
     ],
     "date_added": "2026-12-11",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/iraniandentalcenter-639a1b/"
+  },
+  {
+    "name": "Cabinet Dr Awatef ELKABIRI",
+    "city": "الجديدة",
+    "country": "MA",
+    "specialty": "طب وتقويم وتجميل الأسنان",
+    "phone": "212660317864",
+    "slug": "cabinet-dr-awatef-elkabiri-cb385e",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "فحص وتنظيف الأسنان",
+        "name_alt": "Consultation et détartrage",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تقويم الأسنان",
+        "name_alt": "Orthodontie",
+        "price": "12000 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تبييض وتجميل الأسنان",
+        "name_alt": "Blanchiment et esthétique dentaire",
+        "price": "2500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "زراعة الأسنان",
+        "name_alt": "Implant dentaire",
+        "price": "8000 درهم"
+      }
+    ],
+    "date_added": "2026-12-12",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/cabinet-dr-awatef-elkabiri-cb385e/"
+  },
+  {
+    "name": "مجمع الإبداع لطب الأسنان",
+    "city": "الدمام",
+    "country": "SA",
+    "specialty": "طب وتجميل وزراعة الأسنان",
+    "phone": "966557157655",
+    "slug": "ebdaa-dental-dammam-06cf30",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تصميم الابتسامة الرقمي",
+        "name_alt": "Digital Smile Design",
+        "price": "1500 ريال"
+      },
+      {
+        "id": "2",
+        "name": "زراعة الأسنان",
+        "name_alt": "Dental Implant",
+        "price": "4500 ريال"
+      },
+      {
+        "id": "3",
+        "name": "تقويم الأسنان",
+        "name_alt": "Orthodontics",
+        "price": "6500 ريال"
+      },
+      {
+        "id": "4",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "800 ريال"
+      }
+    ],
+    "date_added": "2026-12-12",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/ebdaa-dental-dammam-06cf30/"
+  },
+  {
+    "name": "عيادات العلاج التخصصي لطب الأسنان",
+    "city": "الدمام",
+    "country": "SA",
+    "specialty": "طب وتقويم الأسنان",
+    "phone": "966582190806",
+    "slug": "sdtc-dental-dammam-7998ff",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "استشارة وفحص الأسنان",
+        "name_alt": "Dental Consultation & Checkup",
+        "price": "150 ريال"
+      },
+      {
+        "id": "2",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Teeth Cleaning & Scaling",
+        "price": "300 ريال"
+      },
+      {
+        "id": "3",
+        "name": "تقويم الأسنان المعدني",
+        "name_alt": "Metal Braces",
+        "price": "5500 ريال"
+      },
+      {
+        "id": "4",
+        "name": "حشوات الأسنان التجميلية",
+        "name_alt": "Composite Dental Filling",
+        "price": "350 ريال"
+      }
+    ],
+    "date_added": "2026-12-12",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/sdtc-dental-dammam-7998ff/"
+  },
+  {
+    "name": "عيادة د. أروى عطالله ود. علي العاني لطب الأسنان",
+    "city": "دبي",
+    "country": "AE",
+    "specialty": "طب وتجميل الأسنان",
+    "phone": "971506772006",
+    "slug": "arwa-ali-dental-clinic-033b08",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "فحص وتنظيف الأسنان وتلميعها",
+        "name_alt": "Dental Checkup, Scaling & Polishing",
+        "price": "350 درهم إماراتي"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "1200 درهم إماراتي"
+      },
+      {
+        "id": "3",
+        "name": "عدسات الفينير التجميلية (للسن الواحد)",
+        "name_alt": "Porcelain Dental Veneers (Per Tooth)",
+        "price": "2500 درهم إماراتي"
+      },
+      {
+        "id": "4",
+        "name": "زراعة الأسنان",
+        "name_alt": "Dental Implant",
+        "price": "5500 درهم إماراتي"
+      }
+    ],
+    "date_added": "2026-12-12",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/arwa-ali-dental-clinic-033b08/"
   }
 ]
