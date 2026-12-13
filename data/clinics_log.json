@@ -2151,5 +2151,116 @@
     ],
     "date_added": "2026-12-12",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/arwa-ali-dental-clinic-033b08/"
+  },
+  {
+    "name": "عيادة الدكتور ياسر شعيبي للأمراض الجلدية والتجميل والليزر",
+    "city": "طنجة",
+    "country": "MA",
+    "specialty": "طب الجلد والتجميل الطبي والليزر",
+    "phone": "212664320407",
+    "slug": "dr-yassir-chaibi-dermatologie-tanger-d05cba",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إزالة الشعر بالليزر",
+        "name_alt": "Épilation laser",
+        "price": "400 - 1500 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حقن البوتوكس",
+        "name_alt": "Injection de Botox",
+        "price": "1800 - 3000 درهم"
+      },
+      {
+        "id": "3",
+        "name": "حقن الفيلر",
+        "name_alt": "Injection de comblement (Filler)",
+        "price": "2000 - 3500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "التقشير الطبي للبشرة",
+        "name_alt": "Peeling médical",
+        "price": "600 - 1200 درهم"
+      }
+    ],
+    "date_added": "2026-12-13",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-yassir-chaibi-dermatologie-tanger-d05cba/"
+  },
+  {
+    "name": "مركز محمد لتقويم الأسنان",
+    "city": "مسقط",
+    "country": "OM",
+    "specialty": "تقويم الأسنان",
+    "phone": "96879925788",
+    "slug": "mohammad-orthodontic-center-fb1ec4",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "استشارة وفحص تقويم الأسنان",
+        "name_alt": "Orthodontic Consultation & Exam",
+        "price": "15 ر.ع"
+      },
+      {
+        "id": "2",
+        "name": "تقويم الأسنان المعدني",
+        "name_alt": "Metal Braces",
+        "price": "450 ر.ع"
+      },
+      {
+        "id": "3",
+        "name": "تقويم الأسنان الشفاف",
+        "name_alt": "Clear Aligners",
+        "price": "850 ر.ع"
+      },
+      {
+        "id": "4",
+        "name": "تثبيت الأسنان ومتابعة التقويم",
+        "name_alt": "Retainer & Follow-up",
+        "price": "60 ر.ع"
+      }
+    ],
+    "date_added": "2026-12-13",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/mohammad-orthodontic-center-fb1ec4/"
+  },
+  {
+    "name": "Doctor Monther Numan Dental Clinic",
+    "city": "المنامة",
+    "country": "BH",
+    "specialty": "طب الأسنان",
+    "phone": "97332030010",
+    "slug": "doctor-monther-numan-dental-clinic-407303",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "فحص واستشارة طبية للأسنان",
+        "name_alt": "Dental Consultation & Check-up",
+        "price": "10 د.ب"
+      },
+      {
+        "id": "2",
+        "name": "تنظيف وتلميع الأسنان",
+        "name_alt": "Scaling and Polishing",
+        "price": "20 د.ب"
+      },
+      {
+        "id": "3",
+        "name": "حشوة تجميلية للأسنان",
+        "name_alt": "Composite Dental Filling",
+        "price": "22 د.ب"
+      },
+      {
+        "id": "4",
+        "name": "تبييض الأسنان",
+        "name_alt": "Teeth Whitening",
+        "price": "65 د.ب"
+      }
+    ],
+    "date_added": "2026-12-13",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/doctor-monther-numan-dental-clinic-407303/"
   }
 ]
