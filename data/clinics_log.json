@@ -2262,5 +2262,116 @@
     ],
     "date_added": "2026-12-13",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/doctor-monther-numan-dental-clinic-407303/"
+  },
+  {
+    "name": "Centre Dentaire La Ville Haute - Dr. Alaoui Ilham",
+    "city": "القنيطرة",
+    "country": "MA",
+    "specialty": "طب الأسنان",
+    "phone": "212689630736",
+    "slug": "centre-dentaire-la-ville-haute-dr-al-cd8588",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "فحص واستشارة طبية للأسنان",
+        "name_alt": "Consultation dentaire",
+        "price": "200 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Détartrage et polissage",
+        "price": "350 درهم"
+      },
+      {
+        "id": "3",
+        "name": "حشو تجميلي للأسنان",
+        "name_alt": "Soin et obturation composite",
+        "price": "400 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تبييض الأسنان",
+        "name_alt": "Blanchiment dentaire",
+        "price": "1800 درهم"
+      }
+    ],
+    "date_added": "2026-12-14",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-la-ville-haute-dr-al-cd8588/"
+  },
+  {
+    "name": "Dentocristal - عيادة دنتوكريستال للأسنان",
+    "city": "القنيطرة",
+    "country": "MA",
+    "specialty": "طب وتجميل وزراعة الأسنان",
+    "phone": "212663480264",
+    "slug": "dentocristal-kenitra-b9879c",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "زراعة الأسنان",
+        "name_alt": "Implant dentaire",
+        "price": "7000 درهم"
+      },
+      {
+        "id": "2",
+        "name": "ابتسامة هوليود وقشور إيماكس",
+        "name_alt": "Hollywood Smile & Facettes E.max",
+        "price": "3000 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان الاحترافي",
+        "name_alt": "Blanchiment dentaire professionnel",
+        "price": "2000 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تنظيف وإزالة الجير",
+        "name_alt": "Détartrage dentaire",
+        "price": "400 درهم"
+      }
+    ],
+    "date_added": "2026-12-14",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dentocristal-kenitra-b9879c/"
+  },
+  {
+    "name": "Centre Dentaire Dr. Ayoub Elaid",
+    "city": "القنيطرة",
+    "country": "MA",
+    "specialty": "طب وتجميل الأسنان",
+    "phone": "212699166587",
+    "slug": "centre-dentaire-dr-ayoub-elaid-90fdd0",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "استشارة وتشخيص الأسنان",
+        "name_alt": "Consultation et bilan dentaire",
+        "price": "200 درهم"
+      },
+      {
+        "id": "2",
+        "name": "علاج التسوس والحشو التجميلي",
+        "name_alt": "Soins des caries et composite esthétique",
+        "price": "450 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تنظيف الأسنان وإزالة التصبغات",
+        "name_alt": "Détartrage et aéropolissage",
+        "price": "350 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تبييض الأسنان التجميلي",
+        "name_alt": "Blanchiment dentaire esthétique",
+        "price": "1900 درهم"
+      }
+    ],
+    "date_added": "2026-12-14",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-dr-ayoub-elaid-90fdd0/"
   }
 ]
