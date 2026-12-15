@@ -2373,5 +2373,338 @@
     ],
     "date_added": "2026-12-14",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-dr-ayoub-elaid-90fdd0/"
+  },
+  {
+    "name": "عيادة الدكتور عماد البنيحياتي لطب وزراعة الأسنان",
+    "city": "الناظور",
+    "country": "MA",
+    "specialty": "طب وجراحة الأسنان والتقويم",
+    "phone": "212666440002",
+    "slug": "dr-imad-al-banyahyati-nador-a35326",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف وتلميع الأسنان",
+        "name_alt": "Détartrage et polissage",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان الاحترافي",
+        "name_alt": "Blanchiment dentaire",
+        "price": "1500 درهم"
+      },
+      {
+        "id": "3",
+        "name": "علاج وتسوس وحشو الأسنان التجميلي",
+        "name_alt": "Plombage composite",
+        "price": "400 درهم"
+      },
+      {
+        "id": "4",
+        "name": "زراعة الأسنان",
+        "name_alt": "Implant dentaire",
+        "price": "6000 درهم"
+      }
+    ],
+    "date_added": "2026-12-15",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-imad-al-banyahyati-nador-a35326/"
+  },
+  {
+    "name": "عيادة الدكتور يوسف المكي لطب الأسنان",
+    "city": "الناظور",
+    "country": "MA",
+    "specialty": "طب وجراحة الأسنان",
+    "phone": "212628029977",
+    "slug": "dr-youssef-el-mekki-nador-423319",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "فحص وتشخيص الأسنان",
+        "name_alt": "Consultation dentaire",
+        "price": "150 درهم"
+      },
+      {
+        "id": "2",
+        "name": "إزالة الجير والكلس",
+        "name_alt": "Détartrage complet",
+        "price": "300 درهم"
+      },
+      {
+        "id": "3",
+        "name": "علاج وحشو العصب",
+        "name_alt": "Traitement de canal (Dévitalisation)",
+        "price": "500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "خلع الأسنان البسيط",
+        "name_alt": "Extraction dentaire",
+        "price": "250 درهم"
+      }
+    ],
+    "date_added": "2026-12-15",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-youssef-el-mekki-nador-423319/"
+  },
+  {
+    "name": "مركز مستعجلات وطب الأسنان الناظور",
+    "city": "الناظور",
+    "country": "MA",
+    "specialty": "طب وجراحة ومستعجلات الأسنان",
+    "phone": "212677677707",
+    "slug": "cabinet-dentaire-urgences-nador-1bd440",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "علاج وترميم الأسنان المكسورة",
+        "name_alt": "Restauration dent cassée",
+        "price": "450 درهم"
+      },
+      {
+        "id": "2",
+        "name": "استشارة مستعجلات الأسنان",
+        "name_alt": "Urgence dentaire",
+        "price": "200 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تنظيف الأسنان وإزالة الترسبات",
+        "name_alt": "Détartrage ultrasons",
+        "price": "300 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تركيب تاج الأسنان السيراميكي",
+        "name_alt": "Couronne céramique",
+        "price": "1300 درهم"
+      }
+    ],
+    "date_added": "2026-12-15",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/cabinet-dentaire-urgences-nador-1bd440/"
+  },
+  {
+    "name": "مركز طب الأسنان والطب التجميلي",
+    "city": "القنيطرة",
+    "country": "MA",
+    "specialty": "طب الأسنان والتجميل",
+    "phone": "212650000000",
+    "slug": "dental-premium-kenitra-df3710",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "زراعة الأسنان",
+        "name_alt": "Implant dentaire",
+        "price": "6000 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تقويم الأسنان الشفاف",
+        "name_alt": "Invisalign",
+        "price": "15000 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تصميم الابتسامة",
+        "name_alt": "Smile Design",
+        "price": "4000 درهم"
+      },
+      {
+        "id": "4",
+        "name": "استشارة طبية",
+        "name_alt": "Consultation",
+        "price": "200 درهم"
+      }
+    ],
+    "date_added": "2026-12-15",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dental-premium-kenitra-df3710/"
+  },
+  {
+    "name": "Smile Dental Center",
+    "city": "الدار البيضاء",
+    "country": "MA",
+    "specialty": "عيادة أسنان",
+    "phone": "212717680671",
+    "slug": "smile-dental-center-332b8b",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Dental Scaling",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حشو الأسنان التجميلي",
+        "name_alt": "Cosmetic Filling",
+        "price": "400 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "1500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "خلع ضرس العقل",
+        "name_alt": "Wisdom Tooth Extraction",
+        "price": "800 درهم"
+      }
+    ],
+    "date_added": "2026-12-15",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/smile-dental-center-332b8b/"
+  },
+  {
+    "name": "ALQUDWAH MEDICAL CENTER",
+    "city": "أبوظبي",
+    "country": "AE",
+    "specialty": "عيادة أسنان",
+    "phone": "971585150971",
+    "slug": "alqudwah-medical-center-e32187",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وتلميعها",
+        "name_alt": "Teeth Cleaning and Polishing",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حشو الأسنان التجميلي",
+        "name_alt": "Cosmetic Dental Filling",
+        "price": "450 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "1200 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تقويم الأسنان المعدني",
+        "name_alt": "Metal Braces",
+        "price": "8000 درهم"
+      }
+    ],
+    "date_added": "2026-12-15",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/alqudwah-medical-center-e32187/"
+  },
+  {
+    "name": "مركز د. صباح الصقبان الطبي",
+    "city": "أبوظبي",
+    "country": "AE",
+    "specialty": "عيادة تجميل وليزر",
+    "phone": "971554304792",
+    "slug": "dr-sabah-alsakban-medical-center-96c4bf",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إزالة الشعر بالليزر للجسم بالكامل",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "790 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حقن الفيلر للوجه",
+        "name_alt": "Facial Filler Injection",
+        "price": "1200 درهم"
+      },
+      {
+        "id": "3",
+        "name": "حقن البوتكس للتجاعيد",
+        "name_alt": "Botox for Wrinkles",
+        "price": "950 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تنظيف البشرة العميق",
+        "name_alt": "Deep Facial Cleansing",
+        "price": "350 درهم"
+      }
+    ],
+    "date_added": "2026-12-15",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-sabah-alsakban-medical-center-96c4bf/"
+  },
+  {
+    "name": "عيادة الابتسامة الأنيقة لطب الأسنان - Elegant Smile Dental Clinic",
+    "city": "الدوحة",
+    "country": "QA",
+    "specialty": "طب وجراحة وتجميل الأسنان",
+    "phone": "97451010897",
+    "slug": "elegant-smile-dental-clinic-bb7e58",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير والتلميع",
+        "name_alt": "Scaling and Polishing",
+        "price": "300 ر.ق"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بجهاز زووم",
+        "name_alt": "Zoom Teeth Whitening",
+        "price": "1200 ر.ق"
+      },
+      {
+        "id": "3",
+        "name": "حشوة أسنان تجميلية كومبوزيت",
+        "name_alt": "Composite Filling",
+        "price": "350 ر.ق"
+      },
+      {
+        "id": "4",
+        "name": "علاج وسحب عصب السن",
+        "name_alt": "Root Canal Treatment",
+        "price": "950 ر.ق"
+      }
+    ],
+    "date_added": "2026-12-15",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/elegant-smile-dental-clinic-bb7e58/"
+  },
+  {
+    "name": "عيادات الهجن",
+    "city": "الخبر",
+    "country": "SA",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "966548364427",
+    "slug": "al-hejin-clinic-khobar-bd01e1",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إزالة الشعر بالليزر (جسم كامل بدون ظهر وبطن)",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "450 ريال"
+      },
+      {
+        "id": "2",
+        "name": "حقن البوتكس لمنطقة الجبهة وحول العين",
+        "name_alt": "Botox Injections",
+        "price": "850 ريال"
+      },
+      {
+        "id": "3",
+        "name": "فيلر الشفايف أو الخدود (1 مل)",
+        "name_alt": "Dermal Filler 1ml",
+        "price": "1100 ريال"
+      },
+      {
+        "id": "4",
+        "name": "جلسة تنظيف البشرة هيدرافيشل",
+        "name_alt": "Hydrafacial Treatment",
+        "price": "350 ريال"
+      }
+    ],
+    "date_added": "2026-12-15",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/al-hejin-clinic-khobar-bd01e1/"
   }
 ]
