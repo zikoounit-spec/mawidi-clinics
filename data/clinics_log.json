@@ -2706,5 +2706,338 @@
     ],
     "date_added": "2026-12-15",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/al-hejin-clinic-khobar-bd01e1/"
+  },
+  {
+    "name": "عيادة الدكتور محمد طالبي لجراحة الأسنان",
+    "city": "الناظور",
+    "country": "MA",
+    "specialty": "طب وجراحة الأسنان",
+    "phone": "212668133899",
+    "slug": "dr-mohamed-talbi-nador-03bfa9",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إزالة الجير وتنظيف الأسنان",
+        "name_alt": "Détartrage et nettoyage dentaire",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "علاج تسوس الأسنان وحشوها",
+        "name_alt": "Soins des caries et obturation",
+        "price": "400 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان",
+        "name_alt": "Blanchiment dentaire",
+        "price": "1500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "خلع الأسنان",
+        "name_alt": "Extraction dentaire",
+        "price": "350 درهم"
+      }
+    ],
+    "date_added": "2026-12-18",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-mohamed-talbi-nador-03bfa9/"
+  },
+  {
+    "name": "Derma Clinic Kénitra - Dr Outini Salima",
+    "city": "القنيطرة",
+    "country": "MA",
+    "specialty": "الطب التجميلي والليزر",
+    "phone": "212682107190",
+    "slug": "derma-clinic-kenitra-7e41b7",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "جلسة إزالة الشعر بالليزر الطبي",
+        "name_alt": "Épilation laser médicale",
+        "price": "600 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تنظيف البشرة العميق والعناية بالنضارة",
+        "name_alt": "Soin visage Hydrafacial",
+        "price": "650 درهم"
+      },
+      {
+        "id": "3",
+        "name": "التقشير الطبي لتجديد البشرة",
+        "name_alt": "Peeling médical",
+        "price": "700 درهم"
+      },
+      {
+        "id": "4",
+        "name": "علاج تساقط الشعر بالبلازما الغنية بالصفائح",
+        "name_alt": "Séance PRP cheveux",
+        "price": "1200 درهم"
+      }
+    ],
+    "date_added": "2026-12-18",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/derma-clinic-kenitra-7e41b7/"
+  },
+  {
+    "name": "Dr Mustapha El Kadri",
+    "city": "الدار البيضاء",
+    "country": "MA",
+    "specialty": "طب الأسنان",
+    "phone": "212661418790",
+    "slug": "dr-mustapha-el-kadri-a307ad",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف وإزالة الجير",
+        "name_alt": "Détartrage",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان",
+        "name_alt": "Blanchiment dentaire",
+        "price": "1500 درهم"
+      },
+      {
+        "id": "3",
+        "name": "علاج تسوس الأسنان",
+        "name_alt": "Soins des caries",
+        "price": "400 درهم"
+      },
+      {
+        "id": "4",
+        "name": "زراعة الأسنان",
+        "name_alt": "Implant dentaire",
+        "price": "6000 درهم"
+      }
+    ],
+    "date_added": "2026-12-18",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-mustapha-el-kadri-a307ad/"
+  },
+  {
+    "name": "مركز لوجين بيوتي (Lojain Beauty Tanger)",
+    "city": "طنجة",
+    "country": "MA",
+    "specialty": "تجميل وعناية بالبشرة والليزر",
+    "phone": "212661542303",
+    "slug": "lojain-beauty-tanger-46947a",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "جلسة تنظيف عميق للبشرة (هيدرافايشل)",
+        "name_alt": "Soin de visage Hydrafacial",
+        "price": "450 درهم"
+      },
+      {
+        "id": "2",
+        "name": "إزالة الشعر بالليزر (منطقة محددة)",
+        "name_alt": "Épilation laser",
+        "price": "600 درهم"
+      },
+      {
+        "id": "3",
+        "name": "ميزوثيرابي لنضارة الوجه",
+        "name_alt": "Mésothérapie visage",
+        "price": "800 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تقشير وتجديد خلايا البشرة",
+        "name_alt": "Peeling rénovateur",
+        "price": "500 درهم"
+      }
+    ],
+    "date_added": "2026-12-18",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/lojain-beauty-tanger-46947a/"
+  },
+  {
+    "name": "عيادة DRFK للتجميل والليزر",
+    "city": "دبي",
+    "country": "AE",
+    "specialty": "تجميل طبي وليزر",
+    "phone": "971588414334",
+    "slug": "drfk-aesthetic-dubai-55f9ae",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "حقن البوتوكس",
+        "name_alt": "Botox Injections",
+        "price": "1200 درهم إماراتي"
+      },
+      {
+        "id": "2",
+        "name": "حقن الفيلر للوجه",
+        "name_alt": "Dermal Fillers",
+        "price": "1500 درهم إماراتي"
+      },
+      {
+        "id": "3",
+        "name": "إزالة الشعر بالليزر (جلسة كاملة)",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "600 درهم إماراتي"
+      },
+      {
+        "id": "4",
+        "name": "جلسة نضارة البشرة والتجديد",
+        "name_alt": "Skin Rejuvenation Session",
+        "price": "850 درهم إماراتي"
+      }
+    ],
+    "date_added": "2026-12-18",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/drfk-aesthetic-dubai-55f9ae/"
+  },
+  {
+    "name": "عيادة بيلانوفا (Bella Nova Clinic)",
+    "city": "مسقط",
+    "country": "OM",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "96893884560",
+    "slug": "bella-nova-clinic-abd77a",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "جلسة إزالة الشعر بالليزر كامل الجسم",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "45 ر.ع"
+      },
+      {
+        "id": "2",
+        "name": "جلسة تنظيف البشرة العميق (هيدرافيشل)",
+        "name_alt": "Deep Cleansing Hydrafacial",
+        "price": "30 ر.ع"
+      },
+      {
+        "id": "3",
+        "name": "حقن البوتوكس التجميلي",
+        "name_alt": "Cosmetic Botox Injection",
+        "price": "75 ر.ع"
+      },
+      {
+        "id": "4",
+        "name": "جلسة نضارة البشرة بالبلازما (PRP)",
+        "name_alt": "PRP Skin Glow Session",
+        "price": "40 ر.ع"
+      }
+    ],
+    "date_added": "2026-12-18",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/bella-nova-clinic-abd77a/"
+  },
+  {
+    "name": "ديفاين كلينك (Define Clinic)",
+    "city": "الكويت",
+    "country": "KW",
+    "specialty": "جلدية وليزر وجراحة تجميلية",
+    "phone": "96598502987",
+    "slug": "define-clinic-kw-53551c",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "استشارة جلدية وتجميل",
+        "name_alt": "Dermatology Consultation",
+        "price": "20 د.ك"
+      },
+      {
+        "id": "2",
+        "name": "حقن بلازما للبشرة والشعر (PRP)",
+        "name_alt": "PRP Injections",
+        "price": "40 د.ك"
+      },
+      {
+        "id": "3",
+        "name": "جلسة فراكشنال ليزر",
+        "name_alt": "Fractional Laser Resurfacing",
+        "price": "50 د.ك"
+      },
+      {
+        "id": "4",
+        "name": "حقن البوتوكس لمنطقة الجبهة",
+        "name_alt": "Forehead Botox",
+        "price": "45 د.ك"
+      }
+    ],
+    "date_added": "2026-12-18",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/define-clinic-kw-53551c/"
+  },
+  {
+    "name": "عيادات ريان الاستثنائية لطب الأسنان",
+    "city": "الدمام",
+    "country": "SA",
+    "specialty": "طب وجراحة وتجميل الأسنان",
+    "phone": "966539505151",
+    "slug": "al-ryan-clinics-dammam-1d8ee2",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "كشف واستشارة الأسنان",
+        "name_alt": "Dental Consultation",
+        "price": "100 ريال"
+      },
+      {
+        "id": "2",
+        "name": "حشوة تجميلية كمبوزيت",
+        "name_alt": "Composite Filling",
+        "price": "250 ريال"
+      },
+      {
+        "id": "3",
+        "name": "علاج وسحب عصب الأسنان",
+        "name_alt": "Root Canal Treatment",
+        "price": "700 ريال"
+      },
+      {
+        "id": "4",
+        "name": "تركيب تاج زيركون",
+        "name_alt": "Zirconia Crown",
+        "price": "900 ريال"
+      }
+    ],
+    "date_added": "2026-12-18",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/al-ryan-clinics-dammam-1d8ee2/"
+  },
+  {
+    "name": "مركز طويل لطب الأسنان - Tawil Dental Center",
+    "city": "الشارقة",
+    "country": "AE",
+    "specialty": "طب وتجميل الأسنان",
+    "phone": "971556601399",
+    "slug": "tawil-dental-center-a7408b",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "فحص عام وتنظيف الأسنان",
+        "name_alt": "Checkup & Teeth Cleaning",
+        "price": "200 AED"
+      },
+      {
+        "id": "2",
+        "name": "حشوة أسنان تجميلية",
+        "name_alt": "Composite Tooth Filling",
+        "price": "350 AED"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان بالعيادة",
+        "name_alt": "In-Office Teeth Whitening",
+        "price": "800 AED"
+      },
+      {
+        "id": "4",
+        "name": "علاج عصب السن",
+        "name_alt": "Root Canal Treatment",
+        "price": "950 AED"
+      }
+    ],
+    "date_added": "2026-12-18",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/tawil-dental-center-a7408b/"
   }
 ]
