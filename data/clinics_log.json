@@ -3039,5 +3039,227 @@
     ],
     "date_added": "2026-12-18",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/tawil-dental-center-a7408b/"
+  },
+  {
+    "name": "Abdelmounaim Laraki",
+    "city": "تطوان",
+    "country": "MA",
+    "specialty": "Chirurgien Dentiste",
+    "phone": "212665487271",
+    "slug": "abdelmounaim-laraki-0be907",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Détartrage et polissage",
+        "price": "300 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حشو الأسنان",
+        "name_alt": "Obturation dentaire",
+        "price": "400 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان",
+        "name_alt": "Blanchiment dentaire",
+        "price": "1500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "خلع سن",
+        "name_alt": "Extraction dentaire",
+        "price": "250 درهم"
+      }
+    ],
+    "date_added": "2026-12-19",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/abdelmounaim-laraki-0be907/"
+  },
+  {
+    "name": "عيادات ابن سينا - فرع الدمام",
+    "city": "الدمام",
+    "country": "SA",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "966537780822",
+    "slug": "avicena-clinics-dammam-c73a77",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "حقن البوتوكس لتجاعيد الوجه",
+        "name_alt": "Facial Botox Injection",
+        "price": "750 ريال"
+      },
+      {
+        "id": "2",
+        "name": "حقن فيلر الشفايف وتحديدها",
+        "name_alt": "Lip Filler Injection",
+        "price": "950 ريال"
+      },
+      {
+        "id": "3",
+        "name": "جلسة ليزر إزالة الشعر كامل الجسم",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "450 ريال"
+      },
+      {
+        "id": "4",
+        "name": "جلسة نضارة البشرة والتنظيف العميق (هيدرافيشل)",
+        "name_alt": "HydraFacial Glow Treatment",
+        "price": "350 ريال"
+      }
+    ],
+    "date_added": "2026-12-19",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/avicena-clinics-dammam-c73a77/"
+  },
+  {
+    "name": "عيادة د. فادي عطا لحود لتقويم وتجميل الأسنان",
+    "city": "أبوظبي",
+    "country": "AE",
+    "specialty": "طب وتقويم وتجميل الأسنان",
+    "phone": "971507524590",
+    "slug": "dr-fadi-lahoud-orthodontics-9967fe",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تقويم الأسنان المعدني التقليدي",
+        "name_alt": "Metal Braces Treatment",
+        "price": "6500 درهم إماراتي"
+      },
+      {
+        "id": "2",
+        "name": "تقويم الأسنان الشفاف",
+        "name_alt": "Clear Aligners",
+        "price": "12000 درهم إماراتي"
+      },
+      {
+        "id": "3",
+        "name": "تنظيف الأسنان وإزالة الجير والتلميع",
+        "name_alt": "Teeth Scaling & Polishing",
+        "price": "350 درهم إماراتي"
+      },
+      {
+        "id": "4",
+        "name": "تبييض الأسنان في العيادة بتقنية زووم / ليزر",
+        "name_alt": "In-Office Teeth Whitening",
+        "price": "950 درهم إماراتي"
+      }
+    ],
+    "date_added": "2026-12-19",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dr-fadi-lahoud-orthodontics-9967fe/"
+  },
+  {
+    "name": "عيادة سمايل لطب الأسنان",
+    "city": "مسقط",
+    "country": "OM",
+    "specialty": "طب وجراحة الأسنان",
+    "phone": "96891020215",
+    "slug": "smile-dental-clinic-muscat-7eb894",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "فحص واستشارة الأسنان",
+        "name_alt": "Dental Consultation",
+        "price": "10 ر.ع"
+      },
+      {
+        "id": "2",
+        "name": "تنظيف وتلميع الأسنان",
+        "name_alt": "Scaling and Polishing",
+        "price": "25 ر.ع"
+      },
+      {
+        "id": "3",
+        "name": "تبييض الأسنان بالعيادة",
+        "name_alt": "In-Clinic Teeth Whitening",
+        "price": "75 ر.ع"
+      },
+      {
+        "id": "4",
+        "name": "حشوة كمبوزيت تجميلية",
+        "name_alt": "Composite Filling",
+        "price": "20 ر.ع"
+      }
+    ],
+    "date_added": "2026-12-19",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/smile-dental-clinic-muscat-7eb894/"
+  },
+  {
+    "name": "Clinique Elle",
+    "city": "دبي",
+    "country": "AE",
+    "specialty": "عيادة جلدية وتجميل طبي وليزر",
+    "phone": "971586183607",
+    "slug": "clinique-elle-dubai-491db8",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "حقن البوتوكس للوجه",
+        "name_alt": "Botox Injections",
+        "price": "1200 درهم إماراتي"
+      },
+      {
+        "id": "2",
+        "name": "حقن الفيلر (1 مل)",
+        "name_alt": "Dermal Filler 1ml",
+        "price": "1500 درهم إماراتي"
+      },
+      {
+        "id": "3",
+        "name": "إزالة الشعر بالليزر للجسم بالكامل",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "950 درهم إماراتي"
+      },
+      {
+        "id": "4",
+        "name": "جلسة هيدرافاشيال متطورة للنضارة",
+        "name_alt": "HydraFacial Deep Cleansing",
+        "price": "650 درهم إماراتي"
+      }
+    ],
+    "date_added": "2026-12-19",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/clinique-elle-dubai-491db8/"
+  },
+  {
+    "name": "DRFK Medical Center",
+    "city": "دبي",
+    "country": "AE",
+    "specialty": "عيادة طب وتجميل الجلد والليزر",
+    "phone": "971525802231",
+    "slug": "drfk-aesthetic-dubai-e9e5ac",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "جلسة مورفيوس 8 لشد البشرة",
+        "name_alt": "Morpheus8 Treatment",
+        "price": "1800 درهم إماراتي"
+      },
+      {
+        "id": "2",
+        "name": "حقن سكلبترا لتحفيز الكولاجين",
+        "name_alt": "Sculptra Aesthetic Injections",
+        "price": "2800 درهم إماراتي"
+      },
+      {
+        "id": "3",
+        "name": "حقن البوتكس التجميلي",
+        "name_alt": "Botox Anti-Aging Injections",
+        "price": "1300 درهم إماراتي"
+      },
+      {
+        "id": "4",
+        "name": "جلسة ليزر كربوني لتجديد البشرة",
+        "name_alt": "Carbon Laser Peel",
+        "price": "600 درهم إماراتي"
+      }
+    ],
+    "date_added": "2026-12-19",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/drfk-aesthetic-dubai-e9e5ac/"
   }
 ]
