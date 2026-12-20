@@ -3261,5 +3261,301 @@
     ],
     "date_added": "2026-12-19",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/drfk-aesthetic-dubai-e9e5ac/"
+  },
+  {
+    "name": "Aesthetic Clinic by Dr Ghizlaine Hayou",
+    "city": "أكادير",
+    "country": "MA",
+    "specialty": "طب التجميل والليزر",
+    "phone": "212668499443",
+    "slug": "aesthetic-clinic-dr-ghizlaine-hayou-f4a12b",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إزالة الشعر بالليزر",
+        "name_alt": "Épilation laser",
+        "price": "600 درهم"
+      },
+      {
+        "id": "2",
+        "name": "حقن البوتوكس للتجاعيد",
+        "name_alt": "Injections de Botox",
+        "price": "2500 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تقشير البشرة الطبي",
+        "name_alt": "Peeling médical",
+        "price": "800 درهم"
+      },
+      {
+        "id": "4",
+        "name": "حقن حمض الهيالورونيك (فيلر)",
+        "name_alt": "Comblement acide hyaluronique",
+        "price": "2800 درهم"
+      }
+    ],
+    "date_added": "2026-12-20",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/aesthetic-clinic-dr-ghizlaine-hayou-f4a12b/"
+  },
+  {
+    "name": "Centre dentaire Dr Oussama Labzour",
+    "city": "أكادير",
+    "country": "MA",
+    "specialty": "طب وجراحة الأسنان",
+    "phone": "212666566005",
+    "slug": "centre-dentaire-dr-oussama-labzour-39ec7c",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف وتلميع الأسنان",
+        "name_alt": "Détartrage et polissage",
+        "price": "400 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالعيادة",
+        "name_alt": "Blanchiment dentaire au fauteuil",
+        "price": "1800 درهم"
+      },
+      {
+        "id": "3",
+        "name": "علاج وحشو الأسنان التجميلي",
+        "name_alt": "Obturation composite esthétique",
+        "price": "500 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تاج سيراميك للأسنان",
+        "name_alt": "Couronne dentaire céramique",
+        "price": "2200 درهم"
+      }
+    ],
+    "date_added": "2026-12-20",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-dr-oussama-labzour-39ec7c/"
+  },
+  {
+    "name": "مركز إزالة الوشم والليزر والتجميل - القنيطرة",
+    "city": "القنيطرة",
+    "country": "MA",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "212652647849",
+    "slug": "cabinet-laser-dermatologie-kenitra-6af7a9",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "إزالة الوشم بالليزر",
+        "name_alt": "Laser Tattoo Removal",
+        "price": "400 درهم"
+      },
+      {
+        "id": "2",
+        "name": "إزالة الشعر بالليزر",
+        "name_alt": "Laser Hair Removal",
+        "price": "500 درهم"
+      },
+      {
+        "id": "3",
+        "name": "تقشير وتنظيف البشرة بالليزر الكربوني",
+        "name_alt": "Carbon Laser Peel",
+        "price": "350 درهم"
+      },
+      {
+        "id": "4",
+        "name": "علاج آثار الندبات وتجديد البشرة",
+        "name_alt": "Fractional Laser Rejuvenation",
+        "price": "700 درهم"
+      }
+    ],
+    "date_added": "2026-12-20",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/cabinet-laser-dermatologie-kenitra-6af7a9/"
+  },
+  {
+    "name": "Aspetar Dental Clinic",
+    "city": "أبوظبي",
+    "country": "AE",
+    "specialty": "عيادة أسنان",
+    "phone": "971506051219",
+    "slug": "aspetar-dental-clinic-536f3e",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Dental Scaling & Polishing",
+        "price": "250 AED"
+      },
+      {
+        "id": "2",
+        "name": "حشوة تجميلية كمبوزيت",
+        "name_alt": "Composite Filling",
+        "price": "350 AED"
+      },
+      {
+        "id": "3",
+        "name": "علاج عصب الأسنان",
+        "name_alt": "Root Canal Treatment",
+        "price": "950 AED"
+      },
+      {
+        "id": "4",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "800 AED"
+      }
+    ],
+    "date_added": "2026-12-20",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/aspetar-dental-clinic-536f3e/"
+  },
+  {
+    "name": "Holistic Dental Center",
+    "city": "أبوظبي",
+    "country": "AE",
+    "specialty": "عيادة أسنان",
+    "phone": "971507223982",
+    "slug": "holistic-dental-center-af3186",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "فحص واستشارة عامة",
+        "name_alt": "Dental Consultation",
+        "price": "150 AED"
+      },
+      {
+        "id": "2",
+        "name": "تنظيف عميق للثة",
+        "name_alt": "Deep Gum Cleaning",
+        "price": "400 AED"
+      },
+      {
+        "id": "3",
+        "name": "تركيب تاج زيركون",
+        "name_alt": "Zirconia Crown",
+        "price": "1200 AED"
+      },
+      {
+        "id": "4",
+        "name": "خلع ضرس بسيط",
+        "name_alt": "Simple Tooth Extraction",
+        "price": "300 AED"
+      }
+    ],
+    "date_added": "2026-12-20",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/holistic-dental-center-af3186/"
+  },
+  {
+    "name": "مركز ديرما كير للجلدية والليزر",
+    "city": "المنامة",
+    "country": "BH",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "97337798899",
+    "slug": "dermacare-bahrain-0b03ce",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "جلسة ليزر إزالة الشعر كامل الجسم",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "65 د.ب"
+      },
+      {
+        "id": "2",
+        "name": "حقن البوتكس للوجه",
+        "name_alt": "Botox Injections",
+        "price": "75 د.ب"
+      },
+      {
+        "id": "3",
+        "name": "حقن الفيلر (1 مل)",
+        "name_alt": "Dermal Filler 1ml",
+        "price": "90 د.ب"
+      },
+      {
+        "id": "4",
+        "name": "جلسة تنظيف عميق هيدرافيشل",
+        "name_alt": "HydraFacial Session",
+        "price": "30 د.ب"
+      }
+    ],
+    "date_added": "2026-12-20",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/dermacare-bahrain-0b03ce/"
+  },
+  {
+    "name": "مجمع الليزر الطبي المتخصص",
+    "city": "جدة",
+    "country": "SA",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "966561876697",
+    "slug": "laser-polyclinic-jeddah-b002cf",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "جلسة إزالة الشعر بالليزر للجسم كامل",
+        "name_alt": "Full Body Laser Hair Removal",
+        "price": "450 ريال"
+      },
+      {
+        "id": "2",
+        "name": "جلسة تنظيف البشرة هيدرافيشل",
+        "name_alt": "HydraFacial Deep Cleansing",
+        "price": "350 ريال"
+      },
+      {
+        "id": "3",
+        "name": "حقن الفيلر التجميلي (1 مل)",
+        "name_alt": "Dermal Filler Injection (1ml)",
+        "price": "1100 ريال"
+      },
+      {
+        "id": "4",
+        "name": "جلسة بلازما لنضارة الوجه (PRP)",
+        "name_alt": "PRP Facial Rejuvenation",
+        "price": "600 ريال"
+      }
+    ],
+    "date_added": "2026-12-20",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/laser-polyclinic-jeddah-b002cf/"
+  },
+  {
+    "name": "مركز صحارى الطبي",
+    "city": "الشارقة",
+    "country": "AE",
+    "specialty": "عيادة أسنان",
+    "phone": "971508821590",
+    "slug": "sahara-medical-centre-4dfada",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تنظيف الأسنان وإزالة الجير",
+        "name_alt": "Teeth Cleaning and Scaling",
+        "price": "250 AED"
+      },
+      {
+        "id": "2",
+        "name": "تبييض الأسنان بالليزر",
+        "name_alt": "Laser Teeth Whitening",
+        "price": "800 AED"
+      },
+      {
+        "id": "3",
+        "name": "حشو الأسنان التجميلي",
+        "name_alt": "Cosmetic Dental Filling",
+        "price": "350 AED"
+      },
+      {
+        "id": "4",
+        "name": "خلع سن عادٍ",
+        "name_alt": "Simple Tooth Extraction",
+        "price": "300 AED"
+      }
+    ],
+    "date_added": "2026-12-20",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/sahara-medical-centre-4dfada/"
   }
 ]
