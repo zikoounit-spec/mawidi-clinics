@@ -3557,5 +3557,116 @@
     ],
     "date_added": "2026-12-20",
     "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/sahara-medical-centre-4dfada/"
+  },
+  {
+    "name": "Centre Dentaire Al Wiam",
+    "city": "الدار البيضاء",
+    "country": "MA",
+    "specialty": "طب الأسنان",
+    "phone": "212674707406",
+    "slug": "centre-dentaire-al-wiam-3187b3",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "استشارة وفحص الأسنان",
+        "name_alt": "Consultation dentaire",
+        "price": "200 درهم"
+      },
+      {
+        "id": "2",
+        "name": "تنظيف وإزالة الجير",
+        "name_alt": "Détartrage et polissage",
+        "price": "400 درهم"
+      },
+      {
+        "id": "3",
+        "name": "علاج وحشو التسوس",
+        "name_alt": "Traitement de carie et obturation",
+        "price": "450 درهم"
+      },
+      {
+        "id": "4",
+        "name": "تبييض الأسنان",
+        "name_alt": "Blanchiment dentaire",
+        "price": "2500 درهم"
+      }
+    ],
+    "date_added": "2026-12-21",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/centre-dentaire-al-wiam-3187b3/"
+  },
+  {
+    "name": "مركز أضواء الحكمة لطب وتقويم الأسنان",
+    "city": "الدمام",
+    "country": "SA",
+    "specialty": "طب وتقويم وتجميل الأسنان",
+    "phone": "966501273577",
+    "slug": "adwaa-alhikma-dental-bc876c",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "تقويم الأسنان",
+        "name_alt": "Orthodontic Braces",
+        "price": "4500 ريال"
+      },
+      {
+        "id": "2",
+        "name": "تنظيف وتبييض الأسنان",
+        "name_alt": "Teeth Cleaning and Whitening",
+        "price": "550 ريال"
+      },
+      {
+        "id": "3",
+        "name": "الحشوات وعلاج العصب",
+        "name_alt": "Dental Fillings and Root Canal",
+        "price": "750 ريال"
+      },
+      {
+        "id": "4",
+        "name": "التركيبات وزراعة الأسنان",
+        "name_alt": "Dental Crowns and Implants",
+        "price": "3200 ريال"
+      }
+    ],
+    "date_added": "2026-12-21",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/adwaa-alhikma-dental-bc876c/"
+  },
+  {
+    "name": "عيادة شيك للجلدية والتجميل",
+    "city": "مسقط",
+    "country": "OM",
+    "specialty": "جلدية وتجميل وليزر",
+    "phone": "96895586151",
+    "slug": "chic-clinic-muscat-7bbf27",
+    "paid": false,
+    "treatments": [
+      {
+        "id": "1",
+        "name": "حقن البوتوكس للتجاعيد",
+        "name_alt": "Botox Injections",
+        "price": "75 ر.ع"
+      },
+      {
+        "id": "2",
+        "name": "فيلر تحديد الشفاه",
+        "name_alt": "Lip Filler",
+        "price": "95 ر.ع"
+      },
+      {
+        "id": "3",
+        "name": "جلسة نضارة وسكن بوستر",
+        "name_alt": "Skin Boosters",
+        "price": "60 ر.ع"
+      },
+      {
+        "id": "4",
+        "name": "ليزر بيكوواي لعلاج التصبغات والندبات",
+        "name_alt": "Picoway Laser Treatment",
+        "price": "45 ر.ع"
+      }
+    ],
+    "date_added": "2026-12-21",
+    "demo_url": "https://zikoounit-spec.github.io/mawidi-clinics/clinics/chic-clinic-muscat-7bbf27/"
   }
 ]
