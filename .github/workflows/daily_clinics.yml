@@ -1,8 +1,6 @@
 name: Daily Clinic Lead & Demo Pipeline
 
 on:
-  schedule:
-    - cron: "0 8 * * *"
   workflow_dispatch:
 
 concurrency:
